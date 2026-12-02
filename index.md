@@ -66,11 +66,11 @@ Private fund commitments, dated marks and pacing on one book.
 
 NAV by share class, 19(a) notices and BDC asset coverage from the book.
 
-- Rent roll · NOI · FFOProperty level and fund level
+- NOI · DSCR · PromoteProperty level and fund level
 
 ### [Real estate funds and REITs](https://1494labs.com/real-estate-fund-accounting/)
 
-Leases, rent roll and property books, with REIT qualification tests tracked from the book.
+Leases, occupancy and NOI by property, DSCR and LTV covenants on the debt, and a deal-by-deal promote, with REIT tests from the book.
 
 - Many funds · One platformClose sign-off and statement runs
 
