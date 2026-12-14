@@ -30,11 +30,17 @@ Every figure opens to the entries and documents behind it. Each period closes on
 
 Share classes, series and fee terms that still tie to the NAV you report.
 
-- Calls · Waterfalls · MarksFund level and company level
+- Calls · Waterfalls · ExitsFund level and company level
 
-### [Private equity and venture](https://1494labs.com/private-equity-fund-accounting/)
+### [Private equity](https://1494labs.com/private-equity-fund-accounting/)
 
 Capital calls, waterfalls and company marks without the workbook.
+
+- SAFEs · Cap tables · MarksCompany by company
+
+### [Venture capital](https://1494labs.com/venture-capital-fund-accounting/)
+
+SAFEs, priced rounds and fully diluted cap tables per company, marks checked against the latest round, and carry split among partners.
 
 - Trusts · PartnershipsEvery asset counted once
 
