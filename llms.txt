@@ -1,6 +1,6 @@
 # 1494 Labs
 
-# Run your fund's books in one system, and stop rebuilding them in spreadsheets.
+# Capital, connected.
 
 ## What the ledger covers.
 
