@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Real estate fund accounting software · 1494 Labs</title>
-<meta name="description" content="Real estate fund accounting with leases and rent roll, straight-line rent, property-level books, NOI and occupancy, and a valuation basis chosen per fund.">
+<meta name="description" content="Real estate fund accounting with leases and rent roll, property-level books, NOI and occupancy, debt terms and coverage ratios, capex against budget, and the fund-level promote.">
 <link rel="canonical" href="https://1494labs.com/real-estate-fund-accounting/">
 <link rel="stylesheet" href="/assets/notes.9fbc0da1.css">
 <link rel="icon" href="/assets/favicon.ico?v=1808" sizes="16x16 32x32 48x48">
@@ -20,14 +20,14 @@
 <meta property="og:url" content="https://1494labs.com/real-estate-fund-accounting/">
 <meta property="og:site_name" content="1494 Labs">
 <meta property="og:title" content="Real estate fund accounting software">
-<meta property="og:description" content="Real estate fund accounting with leases and rent roll, straight-line rent, property-level books, NOI and occupancy, and a valuation basis chosen per fund.">
+<meta property="og:description" content="Real estate fund accounting with leases and rent roll, property-level books, NOI and occupancy, debt terms and coverage ratios, capex against budget, and the fund-level promote.">
 <meta property="og:image" content="https://1494labs.com/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="1494 Labs. Fund, partnership and portfolio accounting.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Real estate fund accounting software">
-<meta name="twitter:description" content="Real estate fund accounting with leases and rent roll, straight-line rent, property-level books, NOI and occupancy, and a valuation basis chosen per fund.">
+<meta name="twitter:description" content="Real estate fund accounting with leases and rent roll, property-level books, NOI and occupancy, debt terms and coverage ratios, capex against budget, and the fund-level promote.">
 <meta name="twitter:image" content="https://1494labs.com/assets/og.png">
 <meta name="twitter:image:alt" content="1494 Labs. Fund, partnership and portfolio accounting.">
 
@@ -96,7 +96,7 @@
 <main class="wrap" id="main">
 <h1>Real estate fund accounting, down to the lease</h1>
 <p class="standfirst">A real estate fund has two sets of numbers that have to agree. The fund's ledger, where investors' capital and the promote live. And the properties underneath it, where rent is billed, leases are amended and operating expenses come in. When the second set sits in a property system and is re-keyed into the first, the gap between them is where the close slows down.</p>
-<p class="byline">Real estate · roughly 6 minutes</p>
+<p class="byline">Real estate · roughly 7 minutes</p>
 <article>
 <h2>Leases and the rent roll</h2>
 <p>A lease records the tenant, the unit and its area, the term, and a base rent schedule with its escalations: fixed steps, steps indexed to inflation with a floor and a cap, and percentage rent over a sales breakpoint. Free-rent periods, security deposits and options sit on the lease too. Renewal, termination and purchase options are recorded as data and are accounted for only when someone exercises them, because whether an option is reasonably certain is a judgment the lease cannot make for you.</p>
@@ -122,10 +122,10 @@
 <div class="tablewrap">
 <table>
 <caption>Two properties, one fund, 2025-01 to 2026-06</caption>
-<thead><tr><th>Property</th><th class="n">Rental revenue</th><th class="n">Recoveries</th><th class="n">Operating expenses</th><th class="n">NOI</th></tr></thead>
+<thead><tr><th>Property</th><th class="n">Rental revenue</th><th class="n">Recoveries</th><th class="n">Other revenue</th><th class="n">Operating expenses</th><th class="n">NOI</th></tr></thead>
 <tbody>
-<tr><td>Office, 30,000 sq ft, mortgaged</td><td class="n">1,107,711.00</td><td class="n">4,153.80</td><td class="n">150,000.00</td><td class="n">961,864.80</td></tr>
-<tr><td>Retail, 10,000 sq ft, unlevered</td><td class="n">648,122.74</td><td class="n">0.00</td><td class="n">57,000.00</td><td class="n">591,122.74</td></tr>
+<tr><td>Office, 30,000 sq ft, mortgaged</td><td class="n">1,107,711.00</td><td class="n">4,153.80</td><td class="n">5,000.00</td><td class="n">150,000.00</td><td class="n">966,864.80</td></tr>
+<tr><td>Retail, 10,000 sq ft, unlevered</td><td class="n">862,363.53</td><td class="n">0.00</td><td class="n">2,000.00</td><td class="n">57,000.00</td><td class="n">807,363.53</td></tr>
 </tbody>
 </table>
 </div>
@@ -137,11 +137,21 @@
 <h2>Valuation basis is a choice per fund</h2>
 <p>A fund elects how it carries its real property. On cost, which is the default, each building is carried at cost less depreciation, and appraisals are recorded as disclosure only. On fair value, the ASC 946 election for investment companies, there is no depreciation: the building is carried at its appraised value and the change runs through unrealized gain or loss. An appraisal records its approach (income capitalization, discounted cash flow or sales comparison) and the NOI it used. It is entered as preliminary and approved by a second person before it moves a value.</p>
 <p>When a building is sold, the realized gain is net proceeds less carrying value. On a cost fund the quarter's depreciation runs first.</p>
-<h2>The debt and the promote</h2>
-<p>A mortgage facility is tied to its property, so its draws, repayments and interest post to that building. Debt service coverage, loan-to-value and debt yield are derived per loan and per property from the facility's accruals, the property's NOI and its latest approved appraisal. With no approved appraisal, loan-to-value is blank rather than computed on book value. Covenant tests record a breach on the reconciliation worklist and block nothing. The promote runs through the <a href="/distribution-waterfall-software/">distribution waterfall</a>, deal by deal or whole-fund as the agreement says.</p>
+<h2>Debt across a property's life</h2>
+<p>A mortgage facility is tied to its property, so its draws, repayments and interest post to that building. The facility carries its own terms: a fixed rate, or an index plus a spread; a day count of 30/360, actual/360 or actual/365; a maturity date; and a fee on any undrawn commitment. Draws and repayments are recorded against the facility.</p>
+<p>Debt service coverage, loan-to-value and debt yield are derived per loan and per property from the facility's accruals, the property's NOI and its latest approved appraisal. With no approved appraisal, loan-to-value is left blank and book value is not substituted. Covenant tests record a breach on the reconciliation worklist and block nothing.</p>
+<p>A refinancing in the middle of the hold is a repayment of one facility and a draw on the next, both against the same building. In a reference fund, an 8,000,000 mortgage at 5.85% is repaid on 30 June 2025 and a 9,500,000 loan at 5.10% is drawn the same day. The building's carrying value, accumulated depreciation and appraisal history are identical on either side of that date. Only the liability changes.</p>
+<h2>Capex against budget</h2>
+<p>Each property has a capex budget by fiscal year and category: building improvements, tenant improvements and leasing commissions. Budgets are entered on the Real Estate page, under Property Finance. Actuals are never typed in. Building improvements are read from the capital improvements posted to the property, and tenant improvements, tenant allowances and leasing commissions are read from what the leases capitalized in the year. The two sit side by side, and the actual changes only when the books do.</p>
+<h2>The promote</h2>
+<p>The promote gets its own section here. The tier mechanics are on the pages for <a href="/distribution-waterfall-software/">distribution waterfalls</a> and <a href="/waterfall-and-carried-interest-accounting/">carried interest accounting</a>. This is how they apply to a property fund's own promote, not to a promote inside a property-level joint venture.</p>
+<p>The waterfall is set from the agreement. Tiers can be measured deal by deal or across the whole fund. A tier can be gated on the investors' IRR or on their multiple of invested capital, and a deal-by-deal promote can also be tested against NAV coverage. A catch-up can be one-way, paying the GP until it reaches its share of profit, or reversible, paying investors back when the GP is ahead.</p>
+<h3>A promote on a sale</h3>
+<p>A second reference fund is closed-end with a deal-by-deal waterfall: an 8% preferred return and a 20% promote with a catch-up. On the day it sold its first building, it paid a distribution of 20,000,000. The building's cost was 14,350,000, its purchase price of 14,000,000 plus 350,000 of capitalized costs, and that is the capital the distribution returns first. The preferred return, the GP's catch-up and the carry are worked from what remains.</p>
 <h2>Related reading</h2>
 <ul class="pagelinks">
 <li><a href="/distribution-waterfall-software/">Distribution waterfall software</a></li>
+<li><a href="/waterfall-and-carried-interest-accounting/">Waterfall and carried interest accounting</a></li>
 <li><a href="/reit-accounting-software/">REIT accounting software</a>, for a REIT that holds these properties</li>
 <li><a href="/private-equity-fund-accounting/">Private equity fund accounting</a></li>
 <li><a href="/capabilities/">Capabilities and status</a></li>

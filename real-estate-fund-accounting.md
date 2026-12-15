@@ -4,7 +4,7 @@ Source: https://1494labs.com/real-estate-fund-accounting/
 
 A real estate fund has two sets of numbers that have to agree. The fund's ledger, where investors' capital and the promote live. And the properties underneath it, where rent is billed, leases are amended and operating expenses come in. When the second set sits in a property system and is re-keyed into the first, the gap between them is where the close slows down.
 
-Real estate · roughly 6 minutes
+Real estate · roughly 7 minutes
 
 ## Leases and the rent roll
 
@@ -36,10 +36,10 @@ The property is a dimension on the journal lines, not a second ledger. Rent, rec
 
 Two properties, one fund, 2025-01 to 2026-06
 
-| Property | Rental revenue | Recoveries | Operating expenses | NOI |
-| --- | --- | --- | --- | --- |
-| Office, 30,000 sq ft, mortgaged | 1,107,711.00 | 4,153.80 | 150,000.00 | 961,864.80 |
-| Retail, 10,000 sq ft, unlevered | 648,122.74 | 0.00 | 57,000.00 | 591,122.74 |
+| Property | Rental revenue | Recoveries | Other revenue | Operating expenses | NOI |
+| --- | --- | --- | --- | --- | --- |
+| Office, 30,000 sq ft, mortgaged | 1,107,711.00 | 4,153.80 | 5,000.00 | 150,000.00 | 966,864.80 |
+| Retail, 10,000 sq ft, unlevered | 862,363.53 | 0.00 | 2,000.00 | 57,000.00 | 807,363.53 |
 
 Fund administration costs of 1,500 a month are attached to no building, so they stay at fund level and appear in neither NOI.
 
@@ -57,13 +57,33 @@ A fund elects how it carries its real property. On cost, which is the default, e
 
 When a building is sold, the realized gain is net proceeds less carrying value. On a cost fund the quarter's depreciation runs first.
 
-## The debt and the promote
+## Debt across a property's life
 
-A mortgage facility is tied to its property, so its draws, repayments and interest post to that building. Debt service coverage, loan-to-value and debt yield are derived per loan and per property from the facility's accruals, the property's NOI and its latest approved appraisal. With no approved appraisal, loan-to-value is blank rather than computed on book value. Covenant tests record a breach on the reconciliation worklist and block nothing. The promote runs through the [distribution waterfall](https://1494labs.com/distribution-waterfall-software/), deal by deal or whole-fund as the agreement says.
+A mortgage facility is tied to its property, so its draws, repayments and interest post to that building. The facility carries its own terms: a fixed rate, or an index plus a spread; a day count of 30/360, actual/360 or actual/365; a maturity date; and a fee on any undrawn commitment. Draws and repayments are recorded against the facility.
+
+Debt service coverage, loan-to-value and debt yield are derived per loan and per property from the facility's accruals, the property's NOI and its latest approved appraisal. With no approved appraisal, loan-to-value is left blank and book value is not substituted. Covenant tests record a breach on the reconciliation worklist and block nothing.
+
+A refinancing in the middle of the hold is a repayment of one facility and a draw on the next, both against the same building. In a reference fund, an 8,000,000 mortgage at 5.85% is repaid on 30 June 2025 and a 9,500,000 loan at 5.10% is drawn the same day. The building's carrying value, accumulated depreciation and appraisal history are identical on either side of that date. Only the liability changes.
+
+## Capex against budget
+
+Each property has a capex budget by fiscal year and category: building improvements, tenant improvements and leasing commissions. Budgets are entered on the Real Estate page, under Property Finance. Actuals are never typed in. Building improvements are read from the capital improvements posted to the property, and tenant improvements, tenant allowances and leasing commissions are read from what the leases capitalized in the year. The two sit side by side, and the actual changes only when the books do.
+
+## The promote
+
+The promote gets its own section here. The tier mechanics are on the pages for [distribution waterfalls](https://1494labs.com/distribution-waterfall-software/) and [carried interest accounting](https://1494labs.com/waterfall-and-carried-interest-accounting/). This is how they apply to a property fund's own promote, not to a promote inside a property-level joint venture.
+
+The waterfall is set from the agreement. Tiers can be measured deal by deal or across the whole fund. A tier can be gated on the investors' IRR or on their multiple of invested capital, and a deal-by-deal promote can also be tested against NAV coverage. A catch-up can be one-way, paying the GP until it reaches its share of profit, or reversible, paying investors back when the GP is ahead.
+
+### A promote on a sale
+
+A second reference fund is closed-end with a deal-by-deal waterfall: an 8% preferred return and a 20% promote with a catch-up. On the day it sold its first building, it paid a distribution of 20,000,000. The building's cost was 14,350,000, its purchase price of 14,000,000 plus 350,000 of capitalized costs, and that is the capital the distribution returns first. The preferred return, the GP's catch-up and the carry are worked from what remains.
 
 ## Related reading
 
 - [Distribution waterfall software](https://1494labs.com/distribution-waterfall-software/)
+
+- [Waterfall and carried interest accounting](https://1494labs.com/waterfall-and-carried-interest-accounting/)
 
 - [REIT accounting software](https://1494labs.com/reit-accounting-software/), for a REIT that holds these properties
 
