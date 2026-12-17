@@ -40,6 +40,12 @@ For hedge fund CFOs, controllers and fund administrators.
 
 - [Side pockets and investor participation](https://1494labs.com/notes/side-pockets-and-investor-participation/)
 
+## Buyer Questions
+
+- [How Does a Partial Redemption Affect an Investor's High-Water Mark?](https://1494labs.com/partial-redemption-and-the-high-water-mark/)
+
+- [Can a Fund Keep Daily NAV Estimates and a Final NAV per Share Class?](https://1494labs.com/daily-nav-estimates-and-final-class-nav/)
+
 ## Questions
 
 ### Can investors in one fund have different fee terms?

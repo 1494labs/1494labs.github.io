@@ -30,6 +30,10 @@ Side pockets are also called illiquid or designated investments and special situ
 
 - [Side pockets and investor participation](https://1494labs.com/notes/side-pockets-and-investor-participation/)
 
+## Buyer Questions
+
+- [How Does a Side Pocket Affect Dealing NAV?](https://1494labs.com/how-a-side-pocket-affects-dealing-nav/)
+
 ## Questions
 
 ### Does dealing NAV exclude the side pocket?

@@ -22,18 +22,6 @@ For private equity managers and administrators running drawdown funds.
 
 - Investor statements show opening capital, contributions, distributions, allocated income and expenses, fees and ending capital. The statement draws these amounts from the investor's recorded account and the fund's reporting period.
 
-- Company Financials & KPIs provides templates for revenue, EBITDA, net debt and custom KPIs. The team can upload a completed template or create a secure submission link for the company. Accepted figures appear beside the company valuation mark, with the submission used recorded.
-
-- The template includes the reporting date and all required metrics. Upload checks cover the expected columns, missing fields, valid dates, duplicate dates and finite numeric values. Revenue, EBITDA and net debt use the company's currency; custom KPIs retain their agreed units.
-
-- Each submission and correction retains its date, currency, source and submitter. The collection history preserves earlier evidence. Operator review accepts or rejects an external submission with a recorded reason.
-
-- The valuation screen shows the collected figures beside the mark and records the financial submission selected for that valuation. Fund report sections include company financials and KPIs and flag companies with missing reports.
-
-- The company Exit screen calculates whole-holding exit proceeds through liquidation preferences, participation and caps. The calculation uses the company's capital structure to allocate the exit value across the security classes.
-
-- The company valuation screen records a dated mark up or down. The company's valuation method and memo stay with the mark, giving quarter-end company valuation records a date and stated calculation approach.
-
 ## Related Notes
 
 - [European and American waterfalls](https://1494labs.com/notes/european-vs-american-waterfall/)
@@ -50,17 +38,13 @@ Yes. Fund setup includes vintage, investment term, extension dates and hard cap 
 
 Yes. Waterfall setup supports European and American policies, with hurdle, catch-up and tier terms. The policy preview calculates the configured distribution sequence so the finance team can review the terms.
 
-### Can a company exit calculation include liquidation preferences?
-
-Yes. Company exit waterfalls calculate proceeds using liquidation preferences, participation and caps. The supported exit action covers the whole holding and allocates the exit value across the company's security classes.
-
-### Can I record a quarter-end portfolio company valuation?
-
-Yes. The company valuation screen records a valuation date, method and memo with the mark. It supports company marks up or down for the reporting date being recorded.
-
 ### Can I see unfunded commitments by investor?
 
 Yes. Capital Accounts reports unfunded commitments per investor and per fund. The fund's setting selects the historical or spot measure used in that view, giving the team a defined basis for the outstanding amount.
+
+### Can an investor statement show flows, fees and ending capital?
+
+Yes. The capital account statement includes opening capital, contributions, distributions, allocated income and expense, fees and ending capital. It records the period's movement for the investor account and its closing balance.
 
 ## Related Accounting Pages
 

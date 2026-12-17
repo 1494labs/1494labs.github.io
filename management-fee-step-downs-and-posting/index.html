@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Do You Calculate Management Fees With Step-Downs and Post the Accrual? · 1494 Labs</title>
+<meta name="description" content="How management fee terms, step-down bands and period offsets feed the calculated accrual, and how the accrual posts to the books.">
+<link rel="canonical" href="https://1494labs.com/management-fee-step-downs-and-posting/">
+<link rel="stylesheet" href="/assets/notes.9fbc0da1.css">
+<link rel="icon" href="/assets/favicon.ico?v=1808" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/assets/favicon.svg?v=1808" sizes="any" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-16x16.png?v=1808" sizes="16x16" type="image/png">
+<link rel="icon" href="/assets/favicon-32x32.png?v=1808" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon-48x48.png?v=1808" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=1808" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest?v=1808">
+<meta name="theme-color" content="#2438EA">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://1494labs.com/management-fee-step-downs-and-posting/">
+<meta property="og:site_name" content="1494 Labs">
+<meta property="og:title" content="How Do You Calculate Management Fees With Step-Downs and Post the Accrual?">
+<meta property="og:description" content="How management fee terms, step-down bands and period offsets feed the calculated accrual, and how the accrual posts to the books.">
+<meta property="og:image" content="https://1494labs.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="1494 Labs. Fund, partnership and portfolio accounting.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Do You Calculate Management Fees With Step-Downs and Post the Accrual?">
+<meta name="twitter:description" content="How management fee terms, step-down bands and period offsets feed the calculated accrual, and how the accrual posts to the books.">
+<meta name="twitter:image" content="https://1494labs.com/assets/og.png">
+<meta name="twitter:image:alt" content="1494 Labs. Fund, partnership and portfolio accounting.">
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "1494 Labs",
+      "item": "https://1494labs.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Capabilities",
+      "item": "https://1494labs.com/capabilities/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How Do You Calculate Management Fees With Step-Downs and Post the Accrual?",
+      "item": "https://1494labs.com/management-fee-step-downs-and-posting/"
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="text/markdown" href="https://1494labs.com/management-fee-step-downs-and-posting.md" title="Markdown">
+</head>
+<body class="buyer-page">
+<header class="site">
+  <div class="bar">
+    <a class="lockup" href="/" aria-label="1494 Labs home">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square">
+            <path d="M5 9 H27"/>
+<path d="M16 9 V26"/>
+          </g>
+          <rect x="7.6" y="14.2" width="5.6" height="2.4" fill="currentColor"/>
+          <rect x="18.8" y="14.2" width="5.6" height="2.4" fill="currentColor"/>
+          <rect x="7.6" y="19.4" width="5.6" height="2.4" fill="currentColor" opacity=".45"/>
+          <rect x="18.8" y="19.4" width="5.6" height="2.4" fill="currentColor" opacity=".45"/>
+        </svg>
+      <span class="wordmark">1494 Labs</span>
+    </a>
+    <nav class="sitenav" aria-label="Site">
+      <a href="/fund-accounting-software/">Platform</a>
+      <a href="/capabilities/">Capabilities</a>
+      <a href="/notes/">Notes</a>
+      <a class="demo" href="/?segment=other#contact">Request a demo</a>
+    </nav>
+    <details class="navmenu">
+      <summary>
+<svg viewBox="0 0 20 20" aria-hidden="true">
+<path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="1.6" fill="none"/>
+</svg>Menu</summary>
+      <nav aria-label="Site menu">
+        <a href="/fund-accounting-software/">Platform</a>
+        <a href="/capabilities/">Capabilities</a>
+        <a href="/notes/">Notes</a>
+        <a class="demo" href="/?segment=other#contact">Request a demo</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<main class="wrap" id="main">
+<h1>How Do You Calculate Management Fees With Step-Downs and Post the Accrual?</h1>
+<article>
+<!-- buyer-capabilities:start -->
+<p>Fee Terms records the rate, calculation basis and marginal step-down bands, and the Fees screen calculates the period accrual from those saved terms. Posting and reversal actions then record the accrual in the fund&#x27;s books.</p>
+<h2>What the Product Does</h2>
+<ul>
+<li data-use-case="fees.management-fee-calc">The Fees screen calculates period management fees from the fund&#x27;s saved terms. Accruals can be posted and reversed, giving the period fee a corresponding accounting entry in the fund&#x27;s books.</li>
+<li data-use-case="fund-setup.management-fee-terms">Fee Terms records management fee rates, calculation basis and step-down bands. The Fees screen holds period offset sources. The fee configuration supplies the terms used when the period management fee is calculated.</li>
+<li data-use-case="fund-setup.share-classes-fee-terms">Share classes hold the terms for unitized funds. Fee classes group investors in capital-based funds. The Share Classes and Fee Terms screens record these arrangements for funds whose investors have different fee terms.</li>
+<li data-use-case="period-close.je-from-every-source">Journal Entries shows the postings created by accounting transactions. Each journal entry retains its source type and source identifier. The entry detail displays the accounting lines and the recorded transaction source.</li>
+</ul>
+<section id="buyer-questions"><h2>Related Questions</h2>
+<h3>Can I set management fee rates and step-downs?</h3>
+<p>Yes. Fee Terms records the rate, calculation basis and marginal step-down bands. Period offset sources are entered in Fees. The period calculation reads the fund&#x27;s configured terms.</p>
+<h3>Can investors in one fund have different fee terms?</h3>
+<p>Yes. Unitized funds use share classes, and capital-based funds use fee classes. The Share Classes and Fee Terms screens record these groups and their terms within the fund.</p>
+<h3>Can I identify the transaction behind a journal entry?</h3>
+<p>Yes. Each journal entry records a source type and source identifier. Journal Entries displays the posting detail and source label; underlying distribution entries also have a direct link to the source transaction.</p>
+<h3>Can a calculated management fee post to the books?</h3>
+<p>Yes. After fee terms are configured, Fees calculates the period accrual and provides posting and reversal actions. The posted accrual records the management fee in the fund&#x27;s accounting books.</p>
+</section>
+<script type="application/ld+json" data-buyer-faq>
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I set management fee rates and step-downs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Fee Terms records the rate, calculation basis and marginal step-down bands. Period offset sources are entered in Fees. The period calculation reads the fund's configured terms."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can investors in one fund have different fee terms?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Unitized funds use share classes, and capital-based funds use fee classes. The Share Classes and Fee Terms screens record these groups and their terms within the fund."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I identify the transaction behind a journal entry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Each journal entry records a source type and source identifier. Journal Entries displays the posting detail and source label; underlying distribution entries also have a direct link to the source transaction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a calculated management fee post to the books?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. After fee terms are configured, Fees calculates the period accrual and provides posting and reversal actions. The posted accrual records the management fee in the fund's accounting books."
+      }
+    }
+  ]
+}
+</script>
+<!-- buyer-capabilities:end -->
+<h2>Related Accounting Pages</h2>
+<ul class="pagelinks">
+<li>
+<a href="/fund-accounting-software/">Fund, Partnership and Investor Accounting</a>
+</li>
+<li>
+<a href="/gp-clawback-measurement-and-repayment/">How Do You Measure a GP Clawback and Record the Repayment?</a>
+</li>
+<li>
+<a href="/replace-a-spreadsheet-distribution-waterfall/">What Can Replace a Spreadsheet Distribution Waterfall?</a>
+</li>
+<li>
+<a href="/buyer-questions/">Buyer Questions</a>
+</li>
+<li>
+<a href="/glossary/">Fund Accounting Glossary</a>
+</li>
+<li>
+<a href="/capabilities/">Capabilities and Status</a>
+</li>
+</ul>
+<div class="endcta">
+<h2>Request a Demo</h2>
+<p>Tell us which funds, structures and accounting terms you need to review.</p>
+<a class="btn" href="/?segment=other#contact">Request a demo</a>
+</div>
+</article>
+</main>
+<div class="wrap">
+<!-- assistant-links:start -->
+  <nav class="assistant-links" aria-label="Page formats and assistants">
+    <a href="https://1494labs.com/management-fee-step-downs-and-posting.md" rel="nofollow">Read Markdown</a>
+  </nav>
+  <!-- assistant-links:end -->
+
+  <footer class="site">
+    <span>&copy; 2026 1494 Labs Inc., a Delaware corporation, 6 Liberty Square #2721, Boston, MA 02109</span>
+    <a href="/">Home</a>
+    <a href="/notes/">Notes</a>
+  <a href="/glossary/">Glossary</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="/security/">Security</a>
+    <a href="/terms/">Terms</a>
+    <a href="mailto:hello@1494labs.com">hello@1494labs.com</a>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -30,6 +30,16 @@ For family office finance teams accounting for holding companies, partnerships a
 
 Holdco means holding company. Family partnerships, trusts, GRATs and personal accounts are vehicle types in the household structure. Ownership follows the recorded capital holdings.
 
+## Buyer Questions
+
+- [How Do You Allocate Fund Income Through Several Ownership Layers?](https://1494labs.com/income-allocation-through-ownership-layers/)
+
+- [How Do You Model Trusts, GRATs and Partnerships in One Household Book?](https://1494labs.com/trusts-grats-and-partnerships-in-one-household-book/)
+
+- [Can You Record Trust Beneficiary Interests Alongside the Trust?](https://1494labs.com/trust-beneficiary-interests-alongside-the-trust/)
+
+- [How Can a Family Office Replace Spreadsheets for Household Net Worth Reporting?](https://1494labs.com/replace-spreadsheets-for-household-net-worth/)
+
 ## Questions
 
 ### Can I represent a household's companies, partnerships and trusts?

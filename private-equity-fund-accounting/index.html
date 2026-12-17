@@ -108,12 +108,6 @@
 <li data-use-case="fees.management-fee-calc">The Fees screen calculates period management fees from the fund&#x27;s saved terms. Accruals can be posted and reversed, giving the period fee a corresponding accounting entry in the fund&#x27;s books.</li>
 <li data-use-case="period-close.capital-accounts-tie-gl">Capital Accounts shows investor balances for the selected fund. Accounting checks compare investor capital snapshots with general ledger capital, giving the investor balances a defined tie to the fund&#x27;s capital accounts.</li>
 <li data-use-case="reporting.investor-capital-account-statement">Investor statements show opening capital, contributions, distributions, allocated income and expenses, fees and ending capital. The statement draws these amounts from the investor&#x27;s recorded account and the fund&#x27;s reporting period.</li>
-<li data-use-case="venture.company-metrics-lp-reporting">Company Financials &amp; KPIs provides templates for revenue, EBITDA, net debt and custom KPIs. The team can upload a completed template or create a secure submission link for the company. Accepted figures appear beside the company valuation mark, with the submission used recorded.</li>
-<li data-use-case="venture.company-metrics-lp-reporting">The template includes the reporting date and all required metrics. Upload checks cover the expected columns, missing fields, valid dates, duplicate dates and finite numeric values. Revenue, EBITDA and net debt use the company&#x27;s currency; custom KPIs retain their agreed units.</li>
-<li data-use-case="venture.company-metrics-lp-reporting">Each submission and correction retains its date, currency, source and submitter. The collection history preserves earlier evidence. Operator review accepts or rejects an external submission with a recorded reason.</li>
-<li data-use-case="venture.company-metrics-lp-reporting">The valuation screen shows the collected figures beside the mark and records the financial submission selected for that valuation. Fund report sections include company financials and KPIs and flag companies with missing reports.</li>
-<li data-use-case="venture.exit-waterfall-preferences">The company Exit screen calculates whole-holding exit proceeds through liquidation preferences, participation and caps. The calculation uses the company&#x27;s capital structure to allocate the exit value across the security classes.</li>
-<li data-use-case="venture.portfolio-company-valuation-mark">The company valuation screen records a dated mark up or down. The company&#x27;s valuation method and memo stay with the mark, giving quarter-end company valuation records a date and stated calculation approach.</li>
 </ul>
 <h2>Related Notes</h2>
 <ul class="pagelinks">
@@ -125,12 +119,10 @@
 <p>Yes. Fund setup includes vintage, investment term, extension dates and hard cap for closed-end funds, alongside the legal entity, currency and fiscal year. These fields belong to the fund record.</p>
 <h3>Can I configure European and American waterfall terms?</h3>
 <p>Yes. Waterfall setup supports European and American policies, with hurdle, catch-up and tier terms. The policy preview calculates the configured distribution sequence so the finance team can review the terms.</p>
-<h3>Can a company exit calculation include liquidation preferences?</h3>
-<p>Yes. Company exit waterfalls calculate proceeds using liquidation preferences, participation and caps. The supported exit action covers the whole holding and allocates the exit value across the company&#x27;s security classes.</p>
-<h3>Can I record a quarter-end portfolio company valuation?</h3>
-<p>Yes. The company valuation screen records a valuation date, method and memo with the mark. It supports company marks up or down for the reporting date being recorded.</p>
 <h3>Can I see unfunded commitments by investor?</h3>
 <p>Yes. Capital Accounts reports unfunded commitments per investor and per fund. The fund&#x27;s setting selects the historical or spot measure used in that view, giving the team a defined basis for the outstanding amount.</p>
+<h3>Can an investor statement show flows, fees and ending capital?</h3>
+<p>Yes. The capital account statement includes opening capital, contributions, distributions, allocated income and expense, fees and ending capital. It records the period&#x27;s movement for the investor account and its closing balance.</p>
 </section>
 <script type="application/ld+json" data-buyer-faq>
 {
@@ -155,26 +147,18 @@
     },
     {
       "@type": "Question",
-      "name": "Can a company exit calculation include liquidation preferences?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Company exit waterfalls calculate proceeds using liquidation preferences, participation and caps. The supported exit action covers the whole holding and allocates the exit value across the company's security classes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I record a quarter-end portfolio company valuation?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. The company valuation screen records a valuation date, method and memo with the mark. It supports company marks up or down for the reporting date being recorded."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "Can I see unfunded commitments by investor?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes. Capital Accounts reports unfunded commitments per investor and per fund. The fund's setting selects the historical or spot measure used in that view, giving the team a defined basis for the outstanding amount."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can an investor statement show flows, fees and ending capital?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The capital account statement includes opening capital, contributions, distributions, allocated income and expense, fees and ending capital. It records the period's movement for the investor account and its closing balance."
       }
     }
   ]

@@ -1,6 +1,6 @@
 # 1494 Labs
 
-# Run your fund's books in one system, and stop rebuilding them in spreadsheets.
+# Capital, connected.
 
 ## What the ledger covers.
 
@@ -85,6 +85,61 @@ The capability matrix lists product scope and status.
 
 ## Pages and worked notes
 
+Source: https://1494labs.com/approving-changes-to-investor-bank-details/
+
+# How Do You Control Changes to Investor Bank Details?
+
+Changes to investor bank details go through an approval workflow, and a second person has to approve each change. The investor screen masks the stored details, and revealing them requires a separate permission.
+
+## What the Product Does
+
+- Investor bank details have a change-and-approval workflow. Account details are masked in the investor screen; revealing them requires permission. Approved details supply the bank information used in notices.
+
+- Investor records carry the investor identity and linked legal party. The party record holds legal name, entity type and tax details, giving the investor account a recorded legal identity for accounting and reporting.
+
+- Capital call notices are available as PDFs through the API. The notice carries the investor's amount, due date and wire instructions from approved bank details, for the accounting team's call-notice process.
+
+- Distribution notices are available as PDFs through the API. Each notice belongs to a recorded distribution and provides the investor-facing document for that cash event.
+
+## Related Questions
+
+### Can I keep the investor's legal and tax identity with the account?
+
+Yes. The investor links to a legal party record. Legal name, entity type and tax ID are entered with that party and remain linked to the investor's accounting record.
+
+### Can I retrieve a capital call notice through the API?
+
+Yes. The capital call notice endpoint returns a PDF with the investor's amount, due date and wire instructions. Wire instructions come from approved bank details. The notice is retrieved through the API.
+
+### Can I retrieve an investor distribution notice?
+
+Yes. The distribution notice endpoint returns the PDF for a recorded distribution. It provides the investor-facing notice for that distribution through the API.
+
+### Are changes to investor bank details approved?
+
+Yes. Bank-detail changes require a second person's approval. The investor screen masks the stored details, and revealing them requires a separate permission. Notices use the approved bank details.
+
+## Related Accounting Pages
+
+- [Capital Call and Distribution Software](https://1494labs.com/capital-call-and-distribution-software/)
+
+- [How Do You Track Unfunded Commitments by Investor and Fund?](https://1494labs.com/unfunded-commitments-by-investor-and-fund/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=pevc#contact)
+
+
+---
+
 Source: https://1494labs.com/blocker-corporation-accounting/
 
 # Blocker Corporation Accounting
@@ -140,6 +195,91 @@ Yes. The blocker's fund page provides the period tax accrual and payable view. T
 - [Fund Accounting Glossary](https://1494labs.com/glossary/)
 
 - [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=other#contact)
+
+
+---
+
+Source: https://1494labs.com/buyer-questions/
+
+# Buyer Questions
+
+Each page answers one specific question in its first two sentences, then shows what the product does. Every claim ties to a capability scored complete in the [capability matrix](https://1494labs.com/capabilities/).
+
+## Fees, Carry and Distributions
+
+- [How Do You Measure a GP Clawback and Record the Repayment?](https://1494labs.com/gp-clawback-measurement-and-repayment/)
+
+- [What Can Replace a Spreadsheet Distribution Waterfall?](https://1494labs.com/replace-a-spreadsheet-distribution-waterfall/)
+
+- [How Do You Calculate Management Fees With Step-Downs and Post the Accrual?](https://1494labs.com/management-fee-step-downs-and-posting/)
+
+## Capital Calls, Commitments and Investors
+
+- [How Do You Track Unfunded Commitments by Investor and Fund?](https://1494labs.com/unfunded-commitments-by-investor-and-fund/)
+
+- [How Do You Control Changes to Investor Bank Details?](https://1494labs.com/approving-changes-to-investor-bank-details/)
+
+## Close and Controls
+
+- [How Do You Keep a Trial Balance Frozen at Period Close?](https://1494labs.com/frozen-trial-balance-at-period-close/)
+
+- [How Do You Reopen a Closed Fund Period With a Recorded Reason?](https://1494labs.com/reopening-a-closed-fund-period/)
+
+- [How Do You Trace a Journal Entry Back to the Transaction Behind It?](https://1494labs.com/trace-a-journal-entry-to-its-source/)
+
+- [How Do You Prove Investor Capital Accounts Tie to the General Ledger?](https://1494labs.com/prove-investor-capital-accounts-tie-to-the-ledger/)
+
+- [What Replaces a Spreadsheet Close Checklist and Manual Journal Entries?](https://1494labs.com/replace-a-spreadsheet-close-checklist/)
+
+## Investor Statements and Reporting
+
+- [How Do You Review Investor Statements Before Publishing a Run?](https://1494labs.com/review-investor-statements-before-publishing/)
+
+## Hedge Fund NAV and Performance Fees
+
+- [How Does a Partial Redemption Affect an Investor's High-Water Mark?](https://1494labs.com/partial-redemption-and-the-high-water-mark/)
+
+- [Can Fund Accounting Software Run Equalization or Series Accounting for Each Fund?](https://1494labs.com/equalization-or-series-accounting-per-fund/)
+
+- [How Does a Side Pocket Affect Dealing NAV?](https://1494labs.com/how-a-side-pocket-affects-dealing-nav/)
+
+- [Can a Fund Keep Daily NAV Estimates and a Final NAV per Share Class?](https://1494labs.com/daily-nav-estimates-and-final-class-nav/)
+
+- [What Replaces a Spreadsheet NAV for a Fund With Several Share Classes?](https://1494labs.com/replace-a-spreadsheet-nav-for-several-share-classes/)
+
+## Venture and Portfolio Company Valuation
+
+- [How Do You Calculate Exit Proceeds With Liquidation Preferences and Caps?](https://1494labs.com/exit-proceeds-with-liquidation-preferences-and-caps/)
+
+- [How Do You Record a Quarter-End Valuation for a Portfolio Company?](https://1494labs.com/quarter-end-valuation-for-a-portfolio-company/)
+
+## Fund of Funds Look-Through
+
+- [How Do You Handle a Late Manager Statement in a Fund of Funds?](https://1494labs.com/late-manager-statements-in-a-fund-of-funds/)
+
+## Family Office Structures
+
+- [How Do You Allocate Fund Income Through Several Ownership Layers?](https://1494labs.com/income-allocation-through-ownership-layers/)
+
+- [How Do You Model Trusts, GRATs and Partnerships in One Household Book?](https://1494labs.com/trusts-grats-and-partnerships-in-one-household-book/)
+
+- [Can You Record Trust Beneficiary Interests Alongside the Trust?](https://1494labs.com/trust-beneficiary-interests-alongside-the-trust/)
+
+- [How Can a Family Office Replace Spreadsheets for Household Net Worth Reporting?](https://1494labs.com/replace-spreadsheets-for-household-net-worth/)
+
+## Related Accounting Pages
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Notes](https://1494labs.com/notes/)
 
 ## Request a Demo
 
@@ -277,6 +417,12 @@ For fund managers, allocators and administrators tracking investor commitments a
 
 Commitment budget, called capital and unfunded commitment describe an investor's funding position. Recallable capital and distributions recycled describe returned amounts that the fund terms permit to be called again.
 
+## Buyer Questions
+
+- [How Do You Track Unfunded Commitments by Investor and Fund?](https://1494labs.com/unfunded-commitments-by-investor-and-fund/)
+
+- [How Do You Control Changes to Investor Bank Details?](https://1494labs.com/approving-changes-to-investor-bank-details/)
+
 ## Questions
 
 ### Can I retrieve a capital call notice through the API?
@@ -349,6 +495,18 @@ For controllers and administrators closing funds and reviewing reconciliation ex
 - [ABOR and IBOR](https://1494labs.com/notes/abor-and-ibor/)
 
 - [Converting from a fund administrator](https://1494labs.com/notes/converting-from-a-fund-administrator/)
+
+## Buyer Questions
+
+- [How Do You Keep a Trial Balance Frozen at Period Close?](https://1494labs.com/frozen-trial-balance-at-period-close/)
+
+- [How Do You Reopen a Closed Fund Period With a Recorded Reason?](https://1494labs.com/reopening-a-closed-fund-period/)
+
+- [How Do You Trace a Journal Entry Back to the Transaction Behind It?](https://1494labs.com/trace-a-journal-entry-to-its-source/)
+
+- [How Do You Prove Investor Capital Accounts Tie to the General Ledger?](https://1494labs.com/prove-investor-capital-accounts-tie-to-the-ledger/)
+
+- [What Replaces a Spreadsheet Close Checklist and Manual Journal Entries?](https://1494labs.com/replace-a-spreadsheet-close-checklist/)
 
 ## Questions
 
@@ -907,6 +1065,77 @@ These tools read data and compute saved results. They cannot create journals, po
 
 ---
 
+Source: https://1494labs.com/daily-nav-estimates-and-final-class-nav/
+
+# Can a Fund Keep Daily NAV Estimates and a Final NAV per Share Class?
+
+Yes. NAV supports daily estimates and final period strikes, with share-class and series values, and each daily estimate carries an estimate grade until the period close supersedes it.
+
+## What the Product Does
+
+- NAV supports share-class and series values, with final period strikes and daily estimates. Daily NAV estimates retain their grade and are superseded by the period close, preserving the distinction between daily and closed values.
+
+- NAV records preliminary, final and restated fund values, including share-class lines. The NAV and period-close screens show the fund's strike workflow, with class results available through the share register.
+
+- Share classes hold the terms for unitized funds. Fee classes group investors in capital-based funds. The Share Classes and Fee Terms screens record these arrangements for funds whose investors have different fee terms.
+
+- Side pockets keep designated illiquid investments in total NAV and exclude each participating investor's pocket value from dealing NAV. The Side Pockets screen creates the pocket, previews and posts a carve-out, records investor participation and handles liquidation.
+
+- The carve-out transfers the selected holding into the pocket and freezes the participating investors and their shares. Later subscriptions do not join that existing pocket. Pocket income and gains follow the recorded participants.
+
+- Carve-out and liquidation previews show the proposed amounts before posting. A carve-out leaves total NAV unchanged. Liquidation records the disposal and distributions to the pocket's participants; the final liquidation closes the pocket.
+
+## Related Questions
+
+### Can I strike NAV for the fund and its share classes?
+
+Yes. The NAV workflow supports preliminary and final strikes and restatements. Saved NAV versions include share-class lines, and the share register shows the class results for the fund's strike.
+
+### Can investors in one fund have different fee terms?
+
+Yes. Unitized funds use share classes, and capital-based funds use fee classes. The Share Classes and Fee Terms screens record these groups and their terms within the fund.
+
+### Does dealing NAV exclude the side pocket?
+
+Yes. Total NAV includes the pocket's assets. Dealing NAV subtracts the investor's share of the pocket, using the participation recorded when the investment was carved out. The NAV records carry total NAV, side-pocket value and dealing NAV.
+
+### Can I keep daily NAV estimates and final class NAV?
+
+Yes. NAV supports daily estimates and final period strikes with share-class and series values. Daily estimates carry an estimate grade and are superseded by the close when final NAV is struck.
+
+### Do investors who subscribe later join an existing pocket?
+
+No. An existing pocket uses the participation recorded at its carve-out. Its income, gains and distributions follow those participants. A later subscription into the fund does not add that investor to the pocket.
+
+### Can I preview a carve-out or liquidation before it posts?
+
+Yes. Side Pockets provides previews for the selected carve-out and liquidation. Posting records the movement or disposal and the participant amounts. The carve-out preserves total NAV, and final liquidation pays the participants and closes the pocket.
+
+## Related Accounting Pages
+
+- [Hedge Fund Accounting](https://1494labs.com/hedge-fund-accounting/)
+
+- [How Does a Partial Redemption Affect an Investor's High-Water Mark?](https://1494labs.com/partial-redemption-and-the-high-water-mark/)
+
+- [Can Fund Accounting Software Run Equalization or Series Accounting for Each Fund?](https://1494labs.com/equalization-or-series-accounting-per-fund/)
+
+- [How Does a Side Pocket Affect Dealing NAV?](https://1494labs.com/how-a-side-pocket-affects-dealing-nav/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=hedge#contact)
+
+
+---
+
 Source: https://1494labs.com/distribution-waterfall-software/
 
 # Distribution waterfalls configured from the agreement
@@ -1067,6 +1296,10 @@ Equalization and series accounting are performance-fee terms for investors enter
 
 - [High-water marks and partial redemptions](https://1494labs.com/notes/high-water-marks-and-partial-redemptions/)
 
+## Buyer Questions
+
+- [Can Fund Accounting Software Run Equalization or Series Accounting for Each Fund?](https://1494labs.com/equalization-or-series-accounting-per-fund/)
+
 ## Questions
 
 ### Can I choose equalization or series accounting per fund?
@@ -1106,6 +1339,138 @@ Yes. Equalization records link the adjustment to the subscription and retain the
 Tell us which funds, structures and accounting terms you need to review.
 
 [Request a demo](https://1494labs.com/?segment=hedge#contact)
+
+
+---
+
+Source: https://1494labs.com/equalization-or-series-accounting-per-fund/
+
+# Can Fund Accounting Software Run Equalization or Series Accounting for Each Fund?
+
+Yes, and the approach is chosen per fund in the fund terms. Equalization records the adjustment linked to each subscription, and series accounting keeps each subscription cohort with its own performance-fee history and supports series consolidation with a preview.
+
+## What the Product Does
+
+- Equalization factor or series accounting is chosen per fund. Equalization records the adjustment linked to an investor's subscription. Series accounting keeps subscription cohorts and their performance-fee history, with series consolidation and a preview of the consolidation amounts.
+
+- High-water marks are carried per investor and per series. A partial redemption preserves the continuing investor's fee history; transfers carry the relevant mark and loss history. The incentive-fee calculation uses the configured hurdle and high-water mark.
+
+- Share classes hold the terms for unitized funds. Fee classes group investors in capital-based funds. The Share Classes and Fee Terms screens record these arrangements for funds whose investors have different fee terms.
+
+- NAV supports share-class and series values, with final period strikes and daily estimates. Daily NAV estimates retain their grade and are superseded by the period close, preserving the distinction between daily and closed values.
+
+## Related Questions
+
+### Does a partial redemption preserve the investor's high-water mark?
+
+Yes. The continuing holding retains its high-water-mark history after a partial redemption. Transfer records carry the relevant marks and loss history. Incentive-fee and crystallization records use the investor's configured hurdle and fee terms.
+
+### Can investors in one fund have different fee terms?
+
+Yes. Unitized funds use share classes, and capital-based funds use fee classes. The Share Classes and Fee Terms screens record these groups and their terms within the fund.
+
+### Can I keep daily NAV estimates and final class NAV?
+
+Yes. NAV supports daily estimates and final period strikes with share-class and series values. Daily estimates carry an estimate grade and are superseded by the close when final NAV is struck.
+
+### Can I choose equalization or series accounting per fund?
+
+Yes. Fund terms select the performance-fee approach. Equalization records subscription-linked adjustments, including credits or deposits under the selected terms. Series accounting keeps cohorts with their own fee history and supports consolidation with a preview.
+
+### Can I inspect the adjustment for a mid-period subscriber?
+
+Yes. Equalization records link the adjustment to the subscription and retain the entry values used in its calculation. Adjustment detail shows the recorded credit or deposit. Series funds retain the subscription cohort and its performance-fee history.
+
+## Related Accounting Pages
+
+- [Equalization and Series Accounting](https://1494labs.com/equalization-and-series-accounting/)
+
+- [How Does a Partial Redemption Affect an Investor's High-Water Mark?](https://1494labs.com/partial-redemption-and-the-high-water-mark/)
+
+- [How Does a Side Pocket Affect Dealing NAV?](https://1494labs.com/how-a-side-pocket-affects-dealing-nav/)
+
+- [Can a Fund Keep Daily NAV Estimates and a Final NAV per Share Class?](https://1494labs.com/daily-nav-estimates-and-final-class-nav/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=hedge#contact)
+
+
+---
+
+Source: https://1494labs.com/exit-proceeds-with-liquidation-preferences-and-caps/
+
+# How Do You Calculate Exit Proceeds With Liquidation Preferences and Caps?
+
+The company Exit screen calculates whole-holding exit proceeds through liquidation preferences, participation and caps. The calculation uses the company's capital structure to split the exit value across the security classes.
+
+## What the Product Does
+
+- The company Exit screen calculates whole-holding exit proceeds through liquidation preferences, participation and caps. The calculation uses the company's capital structure to allocate the exit value across the security classes.
+
+- The company valuation screen records a dated mark up or down. The company's valuation method and memo stay with the mark, giving quarter-end company valuation records a date and stated calculation approach.
+
+- Valuations records dated marks for underlying fund interests, portfolio companies and priced instruments. The entry fields follow the asset: fund NAV statements carry an as-of date and source; company marks carry a valuation method and memo.
+
+- Company Financials & KPIs provides templates for revenue, EBITDA, net debt and custom KPIs. The team can upload a completed template or create a secure submission link for the company. Accepted figures appear beside the company valuation mark, with the submission used recorded.
+
+- The template includes the reporting date and all required metrics. Upload checks cover the expected columns, missing fields, valid dates, duplicate dates and finite numeric values. Revenue, EBITDA and net debt use the company's currency; custom KPIs retain their agreed units.
+
+- Each submission and correction retains its date, currency, source and submitter. The collection history preserves earlier evidence. Operator review accepts or rejects an external submission with a recorded reason.
+
+- The valuation screen shows the collected figures beside the mark and records the financial submission selected for that valuation. Fund report sections include company financials and KPIs and flag companies with missing reports.
+
+## Related Questions
+
+### Can I record a quarter-end portfolio company valuation?
+
+Yes. The company valuation screen records a valuation date, method and memo with the mark. It supports company marks up or down for the reporting date being recorded.
+
+### Can I record dated marks for different investment types?
+
+Yes. Valuations supports underlying fund NAV statements, portfolio company valuations and instrument prices. Fund statements record their as-of date and source. Company valuations record the valuation date, method and memo.
+
+### Can a company submit its financials through a secure link?
+
+Yes. An operator creates a company-specific submission link. The company downloads its collection template and uploads the completed figures. External submissions wait for operator acceptance before they become reporting or valuation evidence.
+
+### Can a company exit calculation include liquidation preferences?
+
+Yes. Company exit waterfalls calculate proceeds using liquidation preferences, participation and caps. The supported exit action covers the whole holding and allocates the exit value across the company's security classes.
+
+### Can I define the KPIs each company reports?
+
+Yes. The company template contains revenue, EBITDA and net debt plus the custom metrics the team defines. The downloaded template includes the required reporting-date column and metric fields. Custom KPIs use the agreed units.
+
+### Are dates and numbers checked when a file is uploaded?
+
+Yes. Upload validation checks template columns, required fields, reporting dates, duplicate dates and numeric values. It rejects invalid or non-finite numbers. Currency and the reporting date remain with the accepted figures.
+
+## Related Accounting Pages
+
+- [Portfolio Company KPI Collection](https://1494labs.com/portfolio-company-kpi-collection/)
+
+- [How Do You Record a Quarter-End Valuation for a Portfolio Company?](https://1494labs.com/quarter-end-valuation-for-a-portfolio-company/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=pevc#contact)
 
 
 ---
@@ -1238,6 +1603,65 @@ The family's private fund interests can be looked through a second time, from ea
 Send us the ownership chart, however rough. We will walk you through it consolidated in the product, or stand up a sandbox with a reference household for you to work in.
 
 [Request a demo](https://1494labs.com/?segment=family-office#contact)
+
+
+---
+
+Source: https://1494labs.com/frozen-trial-balance-at-period-close/
+
+# How Do You Keep a Trial Balance Frozen at Period Close?
+
+Reporting provides the trial balance for a fund, including a frozen version that preserves the ledger totals used at the close. Revisions attach to that close, so a reviewer can inspect both.
+
+## What the Product Does
+
+- Reporting provides the trial balance for the fund, including the balance frozen at close and its revisions. The frozen balance preserves the ledger totals used for that close and subsequent review.
+
+- Period Close records period opening, closing and locking events. Reopening requires permission and a recorded reason. The period's event history keeps the actions recorded for a revised close.
+
+- Period Close includes a checklist and reviewer sign-off. A period lock requires the configured sign-off, so the recorded review forms part of the close process before the books are locked.
+
+- Journal Entries shows the postings created by accounting transactions. Each journal entry retains its source type and source identifier. The entry detail displays the accounting lines and the recorded transaction source.
+
+## Related Questions
+
+### Can a closed period be reopened with a recorded reason?
+
+Yes. Period Close supports a governed reopen action for users with reopen permission. The reason is recorded with the event, and the period history retains the closing, locking and reopening actions.
+
+### Can reviewer sign-off gate the period lock?
+
+Yes. The close checklist and review events are recorded for the period. Locking checks that the required sign-off is present, and the reviewer's action remains in the period history.
+
+### Can I identify the transaction behind a journal entry?
+
+Yes. Each journal entry records a source type and source identifier. Journal Entries displays the posting detail and source label; underlying distribution entries also have a direct link to the source transaction.
+
+### Can I retrieve the trial balance frozen at close?
+
+Yes. Reporting includes frozen trial balances and revisions. The frozen balance keeps the ledger totals frozen at the close, so a reviewer can inspect the recorded close and the revisions attached to it.
+
+## Related Accounting Pages
+
+- [Close, Controls and Reconciliation](https://1494labs.com/close-controls-and-reconciliation/)
+
+- [How Do You Reopen a Closed Fund Period With a Recorded Reason?](https://1494labs.com/reopening-a-closed-fund-period/)
+
+- [How Do You Trace a Journal Entry Back to the Transaction Behind It?](https://1494labs.com/trace-a-journal-entry-to-its-source/)
+
+- [How Do You Prove Investor Capital Accounts Tie to the General Ledger?](https://1494labs.com/prove-investor-capital-accounts-tie-to-the-ledger/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=other#contact)
 
 
 ---
@@ -1388,6 +1812,12 @@ For fund managers, allocators and fund administrators.
 - [ABOR and IBOR](https://1494labs.com/notes/abor-and-ibor/)
 
 - [Management fee offsets](https://1494labs.com/notes/management-fee-offsets/)
+
+## Buyer Questions
+
+- [How Do You Calculate Management Fees With Step-Downs and Post the Accrual?](https://1494labs.com/management-fee-step-downs-and-posting/)
+
+- [What Replaces a Spreadsheet NAV for a Fund With Several Share Classes?](https://1494labs.com/replace-a-spreadsheet-nav-for-several-share-classes/)
 
 ## Questions
 
@@ -1782,6 +2212,10 @@ For fund managers, allocators and administrators preparing NAV and investor repo
 
 - [ABOR and IBOR](https://1494labs.com/notes/abor-and-ibor/)
 
+## Buyer Questions
+
+- [How Do You Review Investor Statements Before Publishing a Run?](https://1494labs.com/review-investor-statements-before-publishing/)
+
 ## Questions
 
 ### Can I prepare the financial statements for one fund and period?
@@ -2097,6 +2531,63 @@ A capital call or distribution notice using the applicable ILPA reporting format
 
 ---
 
+Source: https://1494labs.com/gp-clawback-measurement-and-repayment/
+
+# How Do You Measure a GP Clawback and Record the Repayment?
+
+Clawback measurement compares the carry the GP has received with its entitlement under the fund's terms. It records excess carry, interest, escrow applied and prior repayments, and settlement records the GP's repayment for the investors.
+
+## What the Product Does
+
+- Clawback measurement compares the GP's received carry with its entitlement under the fund's terms. The clawback test records excess carry, interest, escrow applied and prior repayments, and settlement records the GP's repayment for the investors.
+
+- Waterfall setup records the hurdle, catch-up and distribution tiers for European or American carry arrangements. A policy preview shows the configured waterfall before it is used for the fund.
+
+- Journal Entries shows the postings created by accounting transactions. Each journal entry retains its source type and source identifier. The entry detail displays the accounting lines and the recorded transaction source.
+
+- NAV records preliminary, final and restated fund values, including share-class lines. The NAV and period-close screens show the fund's strike workflow, with class results available through the share register.
+
+## Related Questions
+
+### Can I configure European and American waterfall terms?
+
+Yes. Waterfall setup supports European and American policies, with hurdle, catch-up and tier terms. The policy preview calculates the configured distribution sequence so the finance team can review the terms.
+
+### Can I identify the transaction behind a journal entry?
+
+Yes. Each journal entry records a source type and source identifier. Journal Entries displays the posting detail and source label; underlying distribution entries also have a direct link to the source transaction.
+
+### Can I strike NAV for the fund and its share classes?
+
+Yes. The NAV workflow supports preliminary and final strikes and restatements. Saved NAV versions include share-class lines, and the share register shows the class results for the fund's strike.
+
+### Can I measure a clawback and record repayment?
+
+Yes. Clawback measurement and tests calculate the obligation under the configured fund terms, including escrow and prior repayments. Settlement records the GP's repayment. The final-liquidation workflow can run the fund's configured clawback test.
+
+## Related Accounting Pages
+
+- [Waterfall and Carried Interest Accounting](https://1494labs.com/waterfall-and-carried-interest-accounting/)
+
+- [What Can Replace a Spreadsheet Distribution Waterfall?](https://1494labs.com/replace-a-spreadsheet-distribution-waterfall/)
+
+- [How Do You Calculate Management Fees With Step-Downs and Post the Accrual?](https://1494labs.com/management-fee-step-downs-and-posting/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=pevc#contact)
+
+
+---
+
 Source: https://1494labs.com/hedge-fund-accounting/
 
 # Hedge Fund Accounting
@@ -2138,6 +2629,12 @@ For hedge fund CFOs, controllers and fund administrators.
 - [High-water marks and partial redemptions](https://1494labs.com/notes/high-water-marks-and-partial-redemptions/)
 
 - [Side pockets and investor participation](https://1494labs.com/notes/side-pockets-and-investor-participation/)
+
+## Buyer Questions
+
+- [How Does a Partial Redemption Affect an Investor's High-Water Mark?](https://1494labs.com/partial-redemption-and-the-high-water-mark/)
+
+- [Can a Fund Keep Daily NAV Estimates and a Final NAV per Share Class?](https://1494labs.com/daily-nav-estimates-and-final-class-nav/)
 
 ## Questions
 
@@ -2240,6 +2737,16 @@ For family office finance teams accounting for holding companies, partnerships a
 
 Holdco means holding company. Family partnerships, trusts, GRATs and personal accounts are vehicle types in the household structure. Ownership follows the recorded capital holdings.
 
+## Buyer Questions
+
+- [How Do You Allocate Fund Income Through Several Ownership Layers?](https://1494labs.com/income-allocation-through-ownership-layers/)
+
+- [How Do You Model Trusts, GRATs and Partnerships in One Household Book?](https://1494labs.com/trusts-grats-and-partnerships-in-one-household-book/)
+
+- [Can You Record Trust Beneficiary Interests Alongside the Trust?](https://1494labs.com/trust-beneficiary-interests-alongside-the-trust/)
+
+- [How Can a Family Office Replace Spreadsheets for Household Net Worth Reporting?](https://1494labs.com/replace-spreadsheets-for-household-net-worth/)
+
 ## Questions
 
 ### Can I represent a household's companies, partnerships and trusts?
@@ -2285,35 +2792,159 @@ Tell us which funds, structures and accounting terms you need to review.
 
 ---
 
+Source: https://1494labs.com/how-a-side-pocket-affects-dealing-nav/
+
+# How Does a Side Pocket Affect Dealing NAV?
+
+Total NAV keeps the pocket's assets, and dealing NAV subtracts each participating investor's share of the pocket, using the participation recorded at the carve-out. The NAV records carry total NAV, side-pocket value and dealing NAV.
+
+## What the Product Does
+
+- Side pockets keep designated illiquid investments in total NAV and exclude each participating investor's pocket value from dealing NAV. The Side Pockets screen creates the pocket, previews and posts a carve-out, records investor participation and handles liquidation.
+
+- The carve-out transfers the selected holding into the pocket and freezes the participating investors and their shares. Later subscriptions do not join that existing pocket. Pocket income and gains follow the recorded participants.
+
+- Carve-out and liquidation previews show the proposed amounts before posting. A carve-out leaves total NAV unchanged. Liquidation records the disposal and distributions to the pocket's participants; the final liquidation closes the pocket.
+
+- NAV supports share-class and series values, with final period strikes and daily estimates. Daily NAV estimates retain their grade and are superseded by the period close, preserving the distinction between daily and closed values.
+
+- NAV records preliminary, final and restated fund values, including share-class lines. The NAV and period-close screens show the fund's strike workflow, with class results available through the share register.
+
+- Share classes hold the terms for unitized funds. Fee classes group investors in capital-based funds. The Share Classes and Fee Terms screens record these arrangements for funds whose investors have different fee terms.
+
+## Related Questions
+
+### Can I keep daily NAV estimates and final class NAV?
+
+Yes. NAV supports daily estimates and final period strikes with share-class and series values. Daily estimates carry an estimate grade and are superseded by the close when final NAV is struck.
+
+### Can I strike NAV for the fund and its share classes?
+
+Yes. The NAV workflow supports preliminary and final strikes and restatements. Saved NAV versions include share-class lines, and the share register shows the class results for the fund's strike.
+
+### Can investors in one fund have different fee terms?
+
+Yes. Unitized funds use share classes, and capital-based funds use fee classes. The Share Classes and Fee Terms screens record these groups and their terms within the fund.
+
+### Does dealing NAV exclude the side pocket?
+
+Yes. Total NAV includes the pocket's assets. Dealing NAV subtracts the investor's share of the pocket, using the participation recorded when the investment was carved out. The NAV records carry total NAV, side-pocket value and dealing NAV.
+
+### Do investors who subscribe later join an existing pocket?
+
+No. An existing pocket uses the participation recorded at its carve-out. Its income, gains and distributions follow those participants. A later subscription into the fund does not add that investor to the pocket.
+
+### Can I preview a carve-out or liquidation before it posts?
+
+Yes. Side Pockets provides previews for the selected carve-out and liquidation. Posting records the movement or disposal and the participant amounts. The carve-out preserves total NAV, and final liquidation pays the participants and closes the pocket.
+
+## Related Accounting Pages
+
+- [Side Pocket Accounting](https://1494labs.com/side-pocket-accounting/)
+
+- [How Does a Partial Redemption Affect an Investor's High-Water Mark?](https://1494labs.com/partial-redemption-and-the-high-water-mark/)
+
+- [Can Fund Accounting Software Run Equalization or Series Accounting for Each Fund?](https://1494labs.com/equalization-or-series-accounting-per-fund/)
+
+- [Can a Fund Keep Daily NAV Estimates and a Final NAV per Share Class?](https://1494labs.com/daily-nav-estimates-and-final-class-nav/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=hedge#contact)
+
+
+---
+
+Source: https://1494labs.com/income-allocation-through-ownership-layers/
+
+# How Do You Allocate Fund Income Through Several Ownership Layers?
+
+Allocations distributes income, expenses and gains through the recorded ownership chain, so results at the fund reach the investors above it. A cascade preview and a confirmation step show the result before it is applied.
+
+## What the Product Does
+
+- Allocations distributes income, expenses and gains through recorded ownership. The allocation screen includes a cascade preview and confirmation for structures with multiple ownership layers, connecting fund results with the investors above them.
+
+- The household structure chart traces ownership through entities. Ownership weights come from the capital holdings, and Allocations uses those relationships to carry income through the chain, including structures with shared ownership subtrees.
+
+- Family Office shows holding companies, family partnerships, trusts, personal accounts and individuals in a household structure. Fund setup records vehicle types, including GRATs, and the structure chart displays the ownership layers.
+
+- Capital Accounts shows investor balances for the selected fund. Accounting checks compare investor capital snapshots with general ledger capital, giving the investor balances a defined tie to the fund's capital accounts.
+
+## Related Questions
+
+### Can income allocations follow ownership across family entities?
+
+Yes. The structure chart and Allocations use ownership weights derived from capital holdings. Income cascades follow those relationships across the household's entities, including shared ownership subtrees.
+
+### Can I represent a household's companies, partnerships and trusts?
+
+Yes. Vehicle setup and the household structure chart support holding companies, partnerships, trusts, personal accounts and individuals. GRAT is a recorded vehicle type. The chart shows the layers represented in the household book.
+
+### Do investor capital accounts tie to general ledger capital?
+
+Yes. The accounting checks compare investor capital balances with the fund's general ledger capital. Capital Accounts displays the investor balances. The tie is an accounting invariant checked across the book.
+
+### Can allocations follow several ownership layers?
+
+Yes. Allocations supports period allocations and ownership cascades. The cascade dialog provides a preview and confirmation, and income, expenses and gains follow the recorded ownership chain to the participating investors.
+
+## Related Accounting Pages
+
+- [Holding Company and Family Office Entity Accounting](https://1494labs.com/holding-company-and-family-office-entity-accounting/)
+
+- [How Do You Model Trusts, GRATs and Partnerships in One Household Book?](https://1494labs.com/trusts-grats-and-partnerships-in-one-household-book/)
+
+- [Can You Record Trust Beneficiary Interests Alongside the Trust?](https://1494labs.com/trust-beneficiary-interests-alongside-the-trust/)
+
+- [How Can a Family Office Replace Spreadsheets for Household Net Worth Reporting?](https://1494labs.com/replace-spreadsheets-for-household-net-worth/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=family-office#contact)
+
+
+---
+
 Source: https://1494labs.com/
 
-Fund accounting software for managers, allocators and administrators
+The financial engine for alternative investments
 
-# Run your fund's books in one system, and stop rebuilding them in spreadsheets.
+# Capital, connected.
 
-Capital accounts, fees, waterfalls and look-through are calculated inside the ledger, so the numbers your investors receive are the numbers on your books. Click any figure below to see where it came from.
+Fund accounting on one double-entry ledger. Manager statements, bank files and capital notices come in. Allocations, fees and waterfalls run on the ledger. Investors, your team and your other systems get the results, and every figure traces back to where it started.
 
 [Request a demo](https://1494labs.com/#contact)[See the full month](https://1494labs.com/#example)
 
-Quaderno · MCCCCLXXXXIIII
+## One ledger at the center.
 
-Per cassa
-A capitale120000
+- ### Connect
 
-**Capital account statement · reference fund**One month · USD
+Manager statements and capital notices are read as they arrive, bank and custodian files are imported, and each is matched to the fund, investor and period. A person confirms it before anything posts.
 
-Opening capital, net profit and loss, and ending capital for six investor accounts. Each figure opens its support.
+- ### Calculate
 
-| Investor account | Opening | Net P&L | Ending |
-| --- | --- | --- | --- |
+Investor allocations, management and incentive fees, waterfalls and carry, through master-feeder and multi-level structures.
 
-Turn on JavaScript to open the figures. The same table is further down this page.
+- ### Explain
 
-Every entry twice, as in 1494. The six accounts sum to the NAV to the cent.
-
-Where this number came from
-
-Each step opens to its journal entries in the product.
+Every figure opens to the entries and documents behind it. Each period closes on a frozen trial balance, reconciled to bank, custodian and administrator files.
 
 ## Start from the kind of fund you run.
 
@@ -2323,11 +2954,17 @@ Each step opens to its journal entries in the product.
 
 Share classes, series and fee terms that still tie to the NAV you report.
 
-- Calls · Waterfalls · MarksFund level and company level
+- Calls · Waterfalls · ExitsFund level and company level
 
-### [Private equity and venture](https://1494labs.com/private-equity-fund-accounting/)
+### [Private equity](https://1494labs.com/private-equity-fund-accounting/)
 
 Capital calls, waterfalls and company marks without the workbook.
+
+- SAFEs · Cap tables · MarksCompany by company
+
+### [Venture capital](https://1494labs.com/venture-capital-fund-accounting/)
+
+SAFEs, priced rounds and fully diluted cap tables per company, marks checked against the latest round, and carry split among partners.
 
 - Trusts · PartnershipsEvery asset counted once
 
@@ -2353,11 +2990,11 @@ Private fund commitments, dated marks and pacing on one book.
 
 NAV by share class, 19(a) notices and BDC asset coverage from the book.
 
-- Rent roll · NOI · FFOProperty level and fund level
+- NOI · DSCR · PromoteProperty level and fund level
 
 ### [Real estate funds and REITs](https://1494labs.com/real-estate-fund-accounting/)
 
-Leases, rent roll and property books, with REIT qualification tests tracked from the book.
+Leases, occupancy and NOI by property, DSCR and LTV on the debt, and the fund's promote, with REIT tests from the book.
 
 - Many funds · One platformClose sign-off and statement runs
 
@@ -2457,6 +3094,12 @@ Cash projection in horizon buckets from settled cash, available liquidity and co
 
 Everything on screen is also in the public API, and AI assistants read the book through MCP.
 
+Where we are going
+
+## Financial information should move between institutions without being rebuilt at every step.
+
+We start with the fund books, because everything downstream depends on them. Founding customers work directly with us and set the order of what we build next.
+
 ## How to check our work.
 
 - ### Shipped status
@@ -2475,16 +3118,70 @@ A scheduled check recomputes every fund's arithmetic each morning.
 
 Any figure can be handed to your auditors with the entries behind it.
 
-## Request a Demo
+## Bring two or three of your hardest cases.
 
-Choose your fund type and leave your email. We will reply with a relevant
-example and arrange a walkthrough or a sandbox with synthetic reference
-funds. Access is arranged by our team after your request.
+We work through them with you in a session, redacted statements and
+exceptions included, and show you the entries and reports that come out.
+Choose your fund type and leave your email, and we will set up the session
+or a sandbox with synthetic reference funds.
 
 Prefer email? Write directly to
 [hello@1494labs.com](mailto:hello@1494labs.com).
 What you send is handled as the [privacy notice](https://1494labs.com/privacy/)
 describes, under the [terms of use](https://1494labs.com/terms/).
+
+
+---
+
+Source: https://1494labs.com/late-manager-statements-in-a-fund-of-funds/
+
+# How Do You Handle a Late Manager Statement in a Fund of Funds?
+
+The valuation process supports late quarter statements and restates the affected reported values. Underlying fund positions keep the manager's mark and performance, including IRR, TVPI, DPI and RVPI.
+
+## What the Product Does
+
+- Underlying fund positions carry manager-reported marks and performance. Valuations and Look-through show position IRR, TVPI, DPI and RVPI, with support for late manager statements and the resulting restatement of reported values.
+
+- Valuations records dated marks for underlying fund interests, portfolio companies and priced instruments. The entry fields follow the asset: fund NAV statements carry an as-of date and source; company marks carry a valuation method and memo.
+
+- Look-through shows the underlying company holdings behind fund investments. It supports as-of views, shared ownership subtrees and CSV export. Company holdings supplied by import become part of the portfolio's underlying exposure view.
+
+- Look-through groups underlying company exposure by geography and sector. The classifications come from linked company records, so the exposure view uses the recorded company classifications when presenting the portfolio totals.
+
+## Related Questions
+
+### Can I record dated marks for different investment types?
+
+Yes. Valuations supports underlying fund NAV statements, portfolio company valuations and instrument prices. Fund statements record their as-of date and source. Company valuations record the valuation date, method and memo.
+
+### Can I look through fund investments to the underlying companies?
+
+Yes. Look-through presents company holdings behind underlying funds, including shared ownership subtrees and as-of views. Underlying holdings arrive by CSV import, and the look-through results can be exported as CSV.
+
+### Can I group underlying company exposure by sector and geography?
+
+Yes. Look-through reports sector and geography subtotals using the linked company records. Holdings without a linked company classification display a blank classification, allowing the team to identify those records.
+
+### Can I record late manager marks and underlying-fund performance?
+
+Yes. Underlying fund positions retain manager marks and position performance, including IRR, TVPI, DPI and RVPI. The valuation process supports late quarter statements and restatement of the affected reported values.
+
+## Related Accounting Pages
+
+- [Fund of funds accounting for hedge, private equity and venture programs](https://1494labs.com/fund-of-funds-accounting/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=fof#contact)
 
 
 ---
@@ -2542,6 +3239,63 @@ Yes. The capital account statement includes opening capital, contributions, dist
 Tell us which funds, structures and accounting terms you need to review.
 
 [Request a demo](https://1494labs.com/?segment=fof#contact)
+
+
+---
+
+Source: https://1494labs.com/management-fee-step-downs-and-posting/
+
+# How Do You Calculate Management Fees With Step-Downs and Post the Accrual?
+
+Fee Terms records the rate, calculation basis and marginal step-down bands, and the Fees screen calculates the period accrual from those saved terms. Posting and reversal actions then record the accrual in the fund's books.
+
+## What the Product Does
+
+- The Fees screen calculates period management fees from the fund's saved terms. Accruals can be posted and reversed, giving the period fee a corresponding accounting entry in the fund's books.
+
+- Fee Terms records management fee rates, calculation basis and step-down bands. The Fees screen holds period offset sources. The fee configuration supplies the terms used when the period management fee is calculated.
+
+- Share classes hold the terms for unitized funds. Fee classes group investors in capital-based funds. The Share Classes and Fee Terms screens record these arrangements for funds whose investors have different fee terms.
+
+- Journal Entries shows the postings created by accounting transactions. Each journal entry retains its source type and source identifier. The entry detail displays the accounting lines and the recorded transaction source.
+
+## Related Questions
+
+### Can I set management fee rates and step-downs?
+
+Yes. Fee Terms records the rate, calculation basis and marginal step-down bands. Period offset sources are entered in Fees. The period calculation reads the fund's configured terms.
+
+### Can investors in one fund have different fee terms?
+
+Yes. Unitized funds use share classes, and capital-based funds use fee classes. The Share Classes and Fee Terms screens record these groups and their terms within the fund.
+
+### Can I identify the transaction behind a journal entry?
+
+Yes. Each journal entry records a source type and source identifier. Journal Entries displays the posting detail and source label; underlying distribution entries also have a direct link to the source transaction.
+
+### Can a calculated management fee post to the books?
+
+Yes. After fee terms are configured, Fees calculates the period accrual and provides posting and reversal actions. The posted accrual records the management fee in the fund's accounting books.
+
+## Related Accounting Pages
+
+- [Fund, Partnership and Investor Accounting](https://1494labs.com/fund-accounting-software/)
+
+- [How Do You Measure a GP Clawback and Record the Repayment?](https://1494labs.com/gp-clawback-measurement-and-repayment/)
+
+- [What Can Replace a Spreadsheet Distribution Waterfall?](https://1494labs.com/replace-a-spreadsheet-distribution-waterfall/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=other#contact)
 
 
 ---
@@ -4069,6 +4823,69 @@ rules still applied.
 
 ---
 
+Source: https://1494labs.com/partial-redemption-and-the-high-water-mark/
+
+# How Does a Partial Redemption Affect an Investor's High-Water Mark?
+
+The continuing holding keeps its high-water-mark history after a partial redemption. Transfer records carry the relevant marks and loss history, and incentive-fee calculations use the investor's configured hurdle and fee terms.
+
+## What the Product Does
+
+- High-water marks are carried per investor and per series. A partial redemption preserves the continuing investor's fee history; transfers carry the relevant mark and loss history. The incentive-fee calculation uses the configured hurdle and high-water mark.
+
+- Equalization factor or series accounting is chosen per fund. Equalization records the adjustment linked to an investor's subscription. Series accounting keeps subscription cohorts and their performance-fee history, with series consolidation and a preview of the consolidation amounts.
+
+- Share classes hold the terms for unitized funds. Fee classes group investors in capital-based funds. The Share Classes and Fee Terms screens record these arrangements for funds whose investors have different fee terms.
+
+- NAV supports share-class and series values, with final period strikes and daily estimates. Daily NAV estimates retain their grade and are superseded by the period close, preserving the distinction between daily and closed values.
+
+## Related Questions
+
+### Can I choose equalization or series accounting per fund?
+
+Yes. Fund terms select the performance-fee approach. Equalization records subscription-linked adjustments, including credits or deposits under the selected terms. Series accounting keeps cohorts with their own fee history and supports consolidation with a preview.
+
+### Can investors in one fund have different fee terms?
+
+Yes. Unitized funds use share classes, and capital-based funds use fee classes. The Share Classes and Fee Terms screens record these groups and their terms within the fund.
+
+### Can I keep daily NAV estimates and final class NAV?
+
+Yes. NAV supports daily estimates and final period strikes with share-class and series values. Daily estimates carry an estimate grade and are superseded by the close when final NAV is struck.
+
+### Does a partial redemption preserve the investor's high-water mark?
+
+Yes. The continuing holding retains its high-water-mark history after a partial redemption. Transfer records carry the relevant marks and loss history. Incentive-fee and crystallization records use the investor's configured hurdle and fee terms.
+
+### Can I inspect the adjustment for a mid-period subscriber?
+
+Yes. Equalization records link the adjustment to the subscription and retain the entry values used in its calculation. Adjustment detail shows the recorded credit or deposit. Series funds retain the subscription cohort and its performance-fee history.
+
+## Related Accounting Pages
+
+- [Hedge Fund Accounting](https://1494labs.com/hedge-fund-accounting/)
+
+- [Can Fund Accounting Software Run Equalization or Series Accounting for Each Fund?](https://1494labs.com/equalization-or-series-accounting-per-fund/)
+
+- [How Does a Side Pocket Affect Dealing NAV?](https://1494labs.com/how-a-side-pocket-affects-dealing-nav/)
+
+- [Can a Fund Keep Daily NAV Estimates and a Final NAV per Share Class?](https://1494labs.com/daily-nav-estimates-and-final-class-nav/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=hedge#contact)
+
+
+---
+
 Source: https://1494labs.com/portfolio-accounting/
 
 # Portfolio Accounting Across Asset Classes
@@ -4180,6 +4997,12 @@ For private equity and venture finance teams collecting company financials and r
 
 Company financials include revenue, EBITDA and net debt. KPIs are the additional operating measures defined in each company template. Reporting dates and company currency stay with the submitted figures.
 
+## Buyer Questions
+
+- [How Do You Calculate Exit Proceeds With Liquidation Preferences and Caps?](https://1494labs.com/exit-proceeds-with-liquidation-preferences-and-caps/)
+
+- [How Do You Record a Quarter-End Valuation for a Portfolio Company?](https://1494labs.com/quarter-end-valuation-for-a-portfolio-company/)
+
 ## Questions
 
 ### Can a company submit its financials through a secure link?
@@ -4247,18 +5070,6 @@ For private equity managers and administrators running drawdown funds.
 
 - Investor statements show opening capital, contributions, distributions, allocated income and expenses, fees and ending capital. The statement draws these amounts from the investor's recorded account and the fund's reporting period.
 
-- Company Financials & KPIs provides templates for revenue, EBITDA, net debt and custom KPIs. The team can upload a completed template or create a secure submission link for the company. Accepted figures appear beside the company valuation mark, with the submission used recorded.
-
-- The template includes the reporting date and all required metrics. Upload checks cover the expected columns, missing fields, valid dates, duplicate dates and finite numeric values. Revenue, EBITDA and net debt use the company's currency; custom KPIs retain their agreed units.
-
-- Each submission and correction retains its date, currency, source and submitter. The collection history preserves earlier evidence. Operator review accepts or rejects an external submission with a recorded reason.
-
-- The valuation screen shows the collected figures beside the mark and records the financial submission selected for that valuation. Fund report sections include company financials and KPIs and flag companies with missing reports.
-
-- The company Exit screen calculates whole-holding exit proceeds through liquidation preferences, participation and caps. The calculation uses the company's capital structure to allocate the exit value across the security classes.
-
-- The company valuation screen records a dated mark up or down. The company's valuation method and memo stay with the mark, giving quarter-end company valuation records a date and stated calculation approach.
-
 ## Related Notes
 
 - [European and American waterfalls](https://1494labs.com/notes/european-vs-american-waterfall/)
@@ -4275,17 +5086,13 @@ Yes. Fund setup includes vintage, investment term, extension dates and hard cap 
 
 Yes. Waterfall setup supports European and American policies, with hurdle, catch-up and tier terms. The policy preview calculates the configured distribution sequence so the finance team can review the terms.
 
-### Can a company exit calculation include liquidation preferences?
-
-Yes. Company exit waterfalls calculate proceeds using liquidation preferences, participation and caps. The supported exit action covers the whole holding and allocates the exit value across the company's security classes.
-
-### Can I record a quarter-end portfolio company valuation?
-
-Yes. The company valuation screen records a valuation date, method and memo with the mark. It supports company marks up or down for the reporting date being recorded.
-
 ### Can I see unfunded commitments by investor?
 
 Yes. Capital Accounts reports unfunded commitments per investor and per fund. The fund's setting selects the historical or spot measure used in that view, giving the team a defined basis for the outstanding amount.
+
+### Can an investor statement show flows, fees and ending capital?
+
+Yes. The capital account statement includes opening capital, contributions, distributions, allocated income and expense, fees and ending capital. It records the period's movement for the investor account and its closing balance.
 
 ## Related Accounting Pages
 
@@ -4350,13 +5157,141 @@ Tell us which funds, structures and accounting terms you need to review.
 
 ---
 
+Source: https://1494labs.com/prove-investor-capital-accounts-tie-to-the-ledger/
+
+# How Do You Prove Investor Capital Accounts Tie to the General Ledger?
+
+Accounting checks compare each investor's capital snapshot with the fund's general ledger capital. Capital Accounts shows the investor balances for the selected fund, and the tie is checked across the book as an accounting invariant.
+
+## What the Product Does
+
+- Capital Accounts shows investor balances for the selected fund. Accounting checks compare investor capital snapshots with general ledger capital, giving the investor balances a defined tie to the fund's capital accounts.
+
+- Journal Entries shows the postings created by accounting transactions. Each journal entry retains its source type and source identifier. The entry detail displays the accounting lines and the recorded transaction source.
+
+- Reporting provides the trial balance for the fund, including the balance frozen at close and its revisions. The frozen balance preserves the ledger totals used for that close and subsequent review.
+
+- Investor statements show opening capital, contributions, distributions, allocated income and expenses, fees and ending capital. The statement draws these amounts from the investor's recorded account and the fund's reporting period.
+
+## Related Questions
+
+### Can I identify the transaction behind a journal entry?
+
+Yes. Each journal entry records a source type and source identifier. Journal Entries displays the posting detail and source label; underlying distribution entries also have a direct link to the source transaction.
+
+### Can I retrieve the trial balance frozen at close?
+
+Yes. Reporting includes frozen trial balances and revisions. The frozen balance keeps the ledger totals frozen at the close, so a reviewer can inspect the recorded close and the revisions attached to it.
+
+### Can an investor statement show flows, fees and ending capital?
+
+Yes. The capital account statement includes opening capital, contributions, distributions, allocated income and expense, fees and ending capital. It records the period's movement for the investor account and its closing balance.
+
+### Do investor capital accounts tie to general ledger capital?
+
+Yes. The accounting checks compare investor capital balances with the fund's general ledger capital. Capital Accounts displays the investor balances. The tie is an accounting invariant checked across the book.
+
+## Related Accounting Pages
+
+- [Close, Controls and Reconciliation](https://1494labs.com/close-controls-and-reconciliation/)
+
+- [How Do You Keep a Trial Balance Frozen at Period Close?](https://1494labs.com/frozen-trial-balance-at-period-close/)
+
+- [How Do You Reopen a Closed Fund Period With a Recorded Reason?](https://1494labs.com/reopening-a-closed-fund-period/)
+
+- [How Do You Trace a Journal Entry Back to the Transaction Behind It?](https://1494labs.com/trace-a-journal-entry-to-its-source/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=other#contact)
+
+
+---
+
+Source: https://1494labs.com/quarter-end-valuation-for-a-portfolio-company/
+
+# How Do You Record a Quarter-End Valuation for a Portfolio Company?
+
+The company valuation screen records a dated mark up or down, with the valuation method and a memo kept alongside it. Collected company financials appear beside the mark, and the submission used is recorded.
+
+## What the Product Does
+
+- The company valuation screen records a dated mark up or down. The company's valuation method and memo stay with the mark, giving quarter-end company valuation records a date and stated calculation approach.
+
+- Valuations records dated marks for underlying fund interests, portfolio companies and priced instruments. The entry fields follow the asset: fund NAV statements carry an as-of date and source; company marks carry a valuation method and memo.
+
+- Company Financials & KPIs provides templates for revenue, EBITDA, net debt and custom KPIs. The team can upload a completed template or create a secure submission link for the company. Accepted figures appear beside the company valuation mark, with the submission used recorded.
+
+- The template includes the reporting date and all required metrics. Upload checks cover the expected columns, missing fields, valid dates, duplicate dates and finite numeric values. Revenue, EBITDA and net debt use the company's currency; custom KPIs retain their agreed units.
+
+- Each submission and correction retains its date, currency, source and submitter. The collection history preserves earlier evidence. Operator review accepts or rejects an external submission with a recorded reason.
+
+- The valuation screen shows the collected figures beside the mark and records the financial submission selected for that valuation. Fund report sections include company financials and KPIs and flag companies with missing reports.
+
+- The company Exit screen calculates whole-holding exit proceeds through liquidation preferences, participation and caps. The calculation uses the company's capital structure to allocate the exit value across the security classes.
+
+## Related Questions
+
+### Can I record dated marks for different investment types?
+
+Yes. Valuations supports underlying fund NAV statements, portfolio company valuations and instrument prices. Fund statements record their as-of date and source. Company valuations record the valuation date, method and memo.
+
+### Can a company submit its financials through a secure link?
+
+Yes. An operator creates a company-specific submission link. The company downloads its collection template and uploads the completed figures. External submissions wait for operator acceptance before they become reporting or valuation evidence.
+
+### Can a company exit calculation include liquidation preferences?
+
+Yes. Company exit waterfalls calculate proceeds using liquidation preferences, participation and caps. The supported exit action covers the whole holding and allocates the exit value across the company's security classes.
+
+### Can I record a quarter-end portfolio company valuation?
+
+Yes. The company valuation screen records a valuation date, method and memo with the mark. It supports company marks up or down for the reporting date being recorded.
+
+### Can I define the KPIs each company reports?
+
+Yes. The company template contains revenue, EBITDA and net debt plus the custom metrics the team defines. The downloaded template includes the required reporting-date column and metric fields. Custom KPIs use the agreed units.
+
+### Are dates and numbers checked when a file is uploaded?
+
+Yes. Upload validation checks template columns, required fields, reporting dates, duplicate dates and numeric values. It rejects invalid or non-finite numbers. Currency and the reporting date remain with the accepted figures.
+
+## Related Accounting Pages
+
+- [Portfolio Company KPI Collection](https://1494labs.com/portfolio-company-kpi-collection/)
+
+- [How Do You Calculate Exit Proceeds With Liquidation Preferences and Caps?](https://1494labs.com/exit-proceeds-with-liquidation-preferences-and-caps/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=pevc#contact)
+
+
+---
+
 Source: https://1494labs.com/real-estate-fund-accounting/
 
 # Real estate fund accounting, down to the lease
 
 A real estate fund has two sets of numbers that have to agree. The fund's ledger, where investors' capital and the promote live. And the properties underneath it, where rent is billed, leases are amended and operating expenses come in. When the second set sits in a property system and is re-keyed into the first, the gap between them is where the close slows down.
 
-Real estate · roughly 6 minutes
+Real estate · roughly 7 minutes
 
 ## Leases and the rent roll
 
@@ -4388,10 +5323,10 @@ The property is a dimension on the journal lines, not a second ledger. Rent, rec
 
 Two properties, one fund, 2025-01 to 2026-06
 
-| Property | Rental revenue | Recoveries | Operating expenses | NOI |
-| --- | --- | --- | --- | --- |
-| Office, 30,000 sq ft, mortgaged | 1,107,711.00 | 4,153.80 | 150,000.00 | 961,864.80 |
-| Retail, 10,000 sq ft, unlevered | 648,122.74 | 0.00 | 57,000.00 | 591,122.74 |
+| Property | Rental revenue | Recoveries | Other revenue | Operating expenses | NOI |
+| --- | --- | --- | --- | --- | --- |
+| Office, 30,000 sq ft, mortgaged | 1,107,711.00 | 4,153.80 | 5,000.00 | 150,000.00 | 966,864.80 |
+| Retail, 10,000 sq ft, unlevered | 862,363.53 | 0.00 | 2,000.00 | 57,000.00 | 807,363.53 |
 
 Fund administration costs of 1,500 a month are attached to no building, so they stay at fund level and appear in neither NOI.
 
@@ -4409,13 +5344,33 @@ A fund elects how it carries its real property. On cost, which is the default, e
 
 When a building is sold, the realized gain is net proceeds less carrying value. On a cost fund the quarter's depreciation runs first.
 
-## The debt and the promote
+## Debt across a property's life
 
-A mortgage facility is tied to its property, so its draws, repayments and interest post to that building. Debt service coverage, loan-to-value and debt yield are derived per loan and per property from the facility's accruals, the property's NOI and its latest approved appraisal. With no approved appraisal, loan-to-value is blank rather than computed on book value. Covenant tests record a breach on the reconciliation worklist and block nothing. The promote runs through the [distribution waterfall](https://1494labs.com/distribution-waterfall-software/), deal by deal or whole-fund as the agreement says.
+A mortgage facility is tied to its property, so its draws, repayments and interest post to that building. The facility carries its own terms: a fixed rate, or an index plus a spread; a day count of 30/360, actual/360 or actual/365; a maturity date; and a fee on any undrawn commitment. Draws and repayments are recorded against the facility.
+
+Debt service coverage, loan-to-value and debt yield are derived per loan and per property from the facility's accruals, the property's NOI and its latest approved appraisal. With no approved appraisal, loan-to-value is left blank and book value is not substituted. Covenant tests record a breach on the reconciliation worklist and block nothing.
+
+A refinancing in the middle of the hold is a repayment of one facility and a draw on the next, both against the same building. In a reference fund, an 8,000,000 mortgage at 5.85% is repaid on 30 June 2025 and a 9,500,000 loan at 5.10% is drawn the same day. The building's carrying value, accumulated depreciation and appraisal history are identical on either side of that date. Only the liability changes.
+
+## Capex against budget
+
+Each property has a capex budget by fiscal year and category: building improvements, tenant improvements and leasing commissions. Budgets are entered on the Real Estate page, under Property Finance. Actuals are never typed in. Building improvements are read from the capital improvements posted to the property, and tenant improvements, tenant allowances and leasing commissions are read from what the leases capitalized in the year. The two sit side by side, and the actual changes only when the books do.
+
+## The promote
+
+The promote gets its own section here. The tier mechanics are on the pages for [distribution waterfalls](https://1494labs.com/distribution-waterfall-software/) and [carried interest accounting](https://1494labs.com/waterfall-and-carried-interest-accounting/). This is how they apply to a property fund's own promote, not to a promote inside a property-level joint venture.
+
+The waterfall is set from the agreement. Tiers can be measured deal by deal or across the whole fund. A tier can be gated on the investors' IRR or on their multiple of invested capital, and a deal-by-deal promote can also be tested against NAV coverage. A catch-up can be one-way, paying the GP until it reaches its share of profit, or reversible, paying investors back when the GP is ahead.
+
+### A promote on a sale
+
+A second reference fund is closed-end with a deal-by-deal waterfall: an 8% preferred return and a 20% promote with a catch-up. On the day it sold its first building, it paid a distribution of 20,000,000. The building's cost was 14,350,000, its purchase price of 14,000,000 plus 350,000 of capitalized costs, and that is the capital the distribution returns first. The preferred return, the GP's catch-up and the carry are worked from what remains.
 
 ## Related reading
 
 - [Distribution waterfall software](https://1494labs.com/distribution-waterfall-software/)
+
+- [Waterfall and carried interest accounting](https://1494labs.com/waterfall-and-carried-interest-accounting/)
 
 - [REIT accounting software](https://1494labs.com/reit-accounting-software/), for a REIT that holds these properties
 
@@ -4601,6 +5556,352 @@ Tell us how the REIT is structured, with or without an operating partnership, an
 
 ---
 
+Source: https://1494labs.com/reopening-a-closed-fund-period/
+
+# How Do You Reopen a Closed Fund Period With a Recorded Reason?
+
+Period Close has a governed reopen action for users who hold reopen permission, and the reason is recorded with the event. The period history keeps the closing, locking and reopening actions.
+
+## What the Product Does
+
+- Period Close records period opening, closing and locking events. Reopening requires permission and a recorded reason. The period's event history keeps the actions recorded for a revised close.
+
+- Period Close includes a checklist and reviewer sign-off. A period lock requires the configured sign-off, so the recorded review forms part of the close process before the books are locked.
+
+- Reporting provides the trial balance for the fund, including the balance frozen at close and its revisions. The frozen balance preserves the ledger totals used for that close and subsequent review.
+
+- Capital Accounts shows investor balances for the selected fund. Accounting checks compare investor capital snapshots with general ledger capital, giving the investor balances a defined tie to the fund's capital accounts.
+
+## Related Questions
+
+### Can reviewer sign-off gate the period lock?
+
+Yes. The close checklist and review events are recorded for the period. Locking checks that the required sign-off is present, and the reviewer's action remains in the period history.
+
+### Can I retrieve the trial balance frozen at close?
+
+Yes. Reporting includes frozen trial balances and revisions. The frozen balance keeps the ledger totals frozen at the close, so a reviewer can inspect the recorded close and the revisions attached to it.
+
+### Do investor capital accounts tie to general ledger capital?
+
+Yes. The accounting checks compare investor capital balances with the fund's general ledger capital. Capital Accounts displays the investor balances. The tie is an accounting invariant checked across the book.
+
+### Can a closed period be reopened with a recorded reason?
+
+Yes. Period Close supports a governed reopen action for users with reopen permission. The reason is recorded with the event, and the period history retains the closing, locking and reopening actions.
+
+## Related Accounting Pages
+
+- [Close, Controls and Reconciliation](https://1494labs.com/close-controls-and-reconciliation/)
+
+- [How Do You Keep a Trial Balance Frozen at Period Close?](https://1494labs.com/frozen-trial-balance-at-period-close/)
+
+- [How Do You Trace a Journal Entry Back to the Transaction Behind It?](https://1494labs.com/trace-a-journal-entry-to-its-source/)
+
+- [How Do You Prove Investor Capital Accounts Tie to the General Ledger?](https://1494labs.com/prove-investor-capital-accounts-tie-to-the-ledger/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=other#contact)
+
+
+---
+
+Source: https://1494labs.com/replace-a-spreadsheet-close-checklist/
+
+# What Replaces a Spreadsheet Close Checklist and Manual Journal Entries?
+
+Period Close holds the checklist and reviewer sign-off in the product, and a period lock requires the configured sign-off. Journal entries are created by the accounting transactions and keep their source type and identifier.
+
+## What the Product Does
+
+- Period Close includes a checklist and reviewer sign-off. A period lock requires the configured sign-off, so the recorded review forms part of the close process before the books are locked.
+
+- Journal Entries shows the postings created by accounting transactions. Each journal entry retains its source type and source identifier. The entry detail displays the accounting lines and the recorded transaction source.
+
+- Period Close records period opening, closing and locking events. Reopening requires permission and a recorded reason. The period's event history keeps the actions recorded for a revised close.
+
+- Reporting provides the trial balance for the fund, including the balance frozen at close and its revisions. The frozen balance preserves the ledger totals used for that close and subsequent review.
+
+## Related Questions
+
+### Can I identify the transaction behind a journal entry?
+
+Yes. Each journal entry records a source type and source identifier. Journal Entries displays the posting detail and source label; underlying distribution entries also have a direct link to the source transaction.
+
+### Can a closed period be reopened with a recorded reason?
+
+Yes. Period Close supports a governed reopen action for users with reopen permission. The reason is recorded with the event, and the period history retains the closing, locking and reopening actions.
+
+### Can I retrieve the trial balance frozen at close?
+
+Yes. Reporting includes frozen trial balances and revisions. The frozen balance keeps the ledger totals frozen at the close, so a reviewer can inspect the recorded close and the revisions attached to it.
+
+### Can reviewer sign-off gate the period lock?
+
+Yes. The close checklist and review events are recorded for the period. Locking checks that the required sign-off is present, and the reviewer's action remains in the period history.
+
+## Related Accounting Pages
+
+- [Close, Controls and Reconciliation](https://1494labs.com/close-controls-and-reconciliation/)
+
+- [How Do You Keep a Trial Balance Frozen at Period Close?](https://1494labs.com/frozen-trial-balance-at-period-close/)
+
+- [How Do You Reopen a Closed Fund Period With a Recorded Reason?](https://1494labs.com/reopening-a-closed-fund-period/)
+
+- [How Do You Trace a Journal Entry Back to the Transaction Behind It?](https://1494labs.com/trace-a-journal-entry-to-its-source/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=other#contact)
+
+
+---
+
+Source: https://1494labs.com/replace-a-spreadsheet-distribution-waterfall/
+
+# What Can Replace a Spreadsheet Distribution Waterfall?
+
+A waterfall configured in the fund's setup can replace it. The hurdle, catch-up and distribution tiers are recorded for European or American carry, and a policy preview shows the configured waterfall before the fund uses it.
+
+## What the Product Does
+
+- Waterfall setup records the hurdle, catch-up and distribution tiers for European or American carry arrangements. A policy preview shows the configured waterfall before it is used for the fund.
+
+- Distribution notices are available as PDFs through the API. Each notice belongs to a recorded distribution and provides the investor-facing document for that cash event.
+
+- Journal Entries shows the postings created by accounting transactions. Each journal entry retains its source type and source identifier. The entry detail displays the accounting lines and the recorded transaction source.
+
+- Clawback measurement compares the GP's received carry with its entitlement under the fund's terms. The clawback test records excess carry, interest, escrow applied and prior repayments, and settlement records the GP's repayment for the investors.
+
+## Related Questions
+
+### Can I retrieve an investor distribution notice?
+
+Yes. The distribution notice endpoint returns the PDF for a recorded distribution. It provides the investor-facing notice for that distribution through the API.
+
+### Can I identify the transaction behind a journal entry?
+
+Yes. Each journal entry records a source type and source identifier. Journal Entries displays the posting detail and source label; underlying distribution entries also have a direct link to the source transaction.
+
+### Can I measure a clawback and record repayment?
+
+Yes. Clawback measurement and tests calculate the obligation under the configured fund terms, including escrow and prior repayments. Settlement records the GP's repayment. The final-liquidation workflow can run the fund's configured clawback test.
+
+### Can I configure European and American waterfall terms?
+
+Yes. Waterfall setup supports European and American policies, with hurdle, catch-up and tier terms. The policy preview calculates the configured distribution sequence so the finance team can review the terms.
+
+## Related Accounting Pages
+
+- [Waterfall and Carried Interest Accounting](https://1494labs.com/waterfall-and-carried-interest-accounting/)
+
+- [How Do You Measure a GP Clawback and Record the Repayment?](https://1494labs.com/gp-clawback-measurement-and-repayment/)
+
+- [How Do You Calculate Management Fees With Step-Downs and Post the Accrual?](https://1494labs.com/management-fee-step-downs-and-posting/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=pevc#contact)
+
+
+---
+
+Source: https://1494labs.com/replace-a-spreadsheet-nav-for-several-share-classes/
+
+# What Replaces a Spreadsheet NAV for a Fund With Several Share Classes?
+
+The NAV workflow strikes the fund and each of its share classes, with preliminary, final and restated versions. Saved versions include the share-class lines, and the share register shows each class's result.
+
+## What the Product Does
+
+- NAV records preliminary, final and restated fund values, including share-class lines. The NAV and period-close screens show the fund's strike workflow, with class results available through the share register.
+
+- Share classes hold the terms for unitized funds. Fee classes group investors in capital-based funds. The Share Classes and Fee Terms screens record these arrangements for funds whose investors have different fee terms.
+
+- NAV supports share-class and series values, with final period strikes and daily estimates. Daily NAV estimates retain their grade and are superseded by the period close, preserving the distinction between daily and closed values.
+
+- The Fees screen calculates period management fees from the fund's saved terms. Accruals can be posted and reversed, giving the period fee a corresponding accounting entry in the fund's books.
+
+## Related Questions
+
+### Can investors in one fund have different fee terms?
+
+Yes. Unitized funds use share classes, and capital-based funds use fee classes. The Share Classes and Fee Terms screens record these groups and their terms within the fund.
+
+### Can I keep daily NAV estimates and final class NAV?
+
+Yes. NAV supports daily estimates and final period strikes with share-class and series values. Daily estimates carry an estimate grade and are superseded by the close when final NAV is struck.
+
+### Can a calculated management fee post to the books?
+
+Yes. After fee terms are configured, Fees calculates the period accrual and provides posting and reversal actions. The posted accrual records the management fee in the fund's accounting books.
+
+### Can I strike NAV for the fund and its share classes?
+
+Yes. The NAV workflow supports preliminary and final strikes and restatements. Saved NAV versions include share-class lines, and the share register shows the class results for the fund's strike.
+
+## Related Accounting Pages
+
+- [Fund, Partnership and Investor Accounting](https://1494labs.com/fund-accounting-software/)
+
+- [How Does a Partial Redemption Affect an Investor's High-Water Mark?](https://1494labs.com/partial-redemption-and-the-high-water-mark/)
+
+- [Can Fund Accounting Software Run Equalization or Series Accounting for Each Fund?](https://1494labs.com/equalization-or-series-accounting-per-fund/)
+
+- [How Does a Side Pocket Affect Dealing NAV?](https://1494labs.com/how-a-side-pocket-affects-dealing-nav/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=hedge#contact)
+
+
+---
+
+Source: https://1494labs.com/replace-spreadsheets-for-household-net-worth/
+
+# How Can a Family Office Replace Spreadsheets for Household Net Worth Reporting?
+
+Family Office gives consolidated net worth by category, holder and period, with movement between periods, from the household's recorded holdings. The results can go into the household reporting package.
+
+## What the Product Does
+
+- The Family Office Net Worth view groups household value by category, holder and period. It includes movement between periods and supports the household reporting package, giving family finance teams a consolidated value view.
+
+- Family Office includes household performance, principal cash flows, exposure, concentration and book-to-market reconciliation. These views sit with the household records so the team can review value, cash movement and investment exposure for the family.
+
+- Family Office shows holding companies, family partnerships, trusts, personal accounts and individuals in a household structure. Fund setup records vehicle types, including GRATs, and the structure chart displays the ownership layers.
+
+- Family vehicles can hold private fund interests, portfolio companies and internal fund interests. Underlying Funds and Companies record the private investments, with fund capital activity attached to the holding vehicle's investment record.
+
+## Related Questions
+
+### Can I review household performance and principal cash flows?
+
+Yes. Family Office includes performance series, principal cash flows, exposure, concentration and book-to-market reconciliation. The views use the household's recorded holdings and activity to present the family's investment and cash position.
+
+### Can I represent a household's companies, partnerships and trusts?
+
+Yes. Vehicle setup and the household structure chart support holding companies, partnerships, trusts, personal accounts and individuals. GRAT is a recorded vehicle type. The chart shows the layers represented in the household book.
+
+### Can a family partnership hold private fund interests and companies?
+
+Yes. Family vehicles use the underlying-fund and company investment records for private holdings. The same asset-side capital activity records calls and distributions on the family vehicle's underlying fund investments.
+
+### Can I see household net worth by entity and asset category?
+
+Yes. Family Office provides consolidated net worth by category, holder and period, including movement. Household reporting packages can include the net worth results for the family's reporting process.
+
+## Related Accounting Pages
+
+- [Holding Company and Family Office Entity Accounting](https://1494labs.com/holding-company-and-family-office-entity-accounting/)
+
+- [How Do You Allocate Fund Income Through Several Ownership Layers?](https://1494labs.com/income-allocation-through-ownership-layers/)
+
+- [How Do You Model Trusts, GRATs and Partnerships in One Household Book?](https://1494labs.com/trusts-grats-and-partnerships-in-one-household-book/)
+
+- [Can You Record Trust Beneficiary Interests Alongside the Trust?](https://1494labs.com/trust-beneficiary-interests-alongside-the-trust/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=family-office#contact)
+
+
+---
+
+Source: https://1494labs.com/review-investor-statements-before-publishing/
+
+# How Do You Review Investor Statements Before Publishing a Run?
+
+Statement runs group generation, review and publication, so the team reviews the generated statements before the run is published. Failures are recorded per account, which keeps one failed statement isolated within the run.
+
+## What the Product Does
+
+- Reporting groups investor statement production into runs. The team generates, reviews and publishes the statements, with failures recorded per account so an individual statement failure is isolated within the run.
+
+- Investor statements show opening capital, contributions, distributions, allocated income and expenses, fees and ending capital. The statement draws these amounts from the investor's recorded account and the fund's reporting period.
+
+- Capital Accounts shows investor balances for the selected fund. Accounting checks compare investor capital snapshots with general ledger capital, giving the investor balances a defined tie to the fund's capital accounts.
+
+- Reporting includes report packs organized by audience. A pack runs for its fund and period and can be exported as PDF or CSV, collecting the selected reports for the intended recipient.
+
+## Related Questions
+
+### Can an investor statement show flows, fees and ending capital?
+
+Yes. The capital account statement includes opening capital, contributions, distributions, allocated income and expense, fees and ending capital. It records the period's movement for the investor account and its closing balance.
+
+### Do investor capital accounts tie to general ledger capital?
+
+Yes. The accounting checks compare investor capital balances with the fund's general ledger capital. Capital Accounts displays the investor balances. The tie is an accounting invariant checked across the book.
+
+### Can I assemble a report pack for a particular audience?
+
+Yes. Report packs are organized by audience and run for a specified fund and period. Pack results can be exported as PDF or CSV for the recipient's reporting process.
+
+### Can I review investor statements before publishing a run?
+
+Yes. Statement runs group generation, review and publication. Each account has its own result, allowing the team to inspect a failed item and review the generated statements before publishing the run.
+
+## Related Accounting Pages
+
+- [Fund and Investor Reporting](https://1494labs.com/fund-and-investor-reporting/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=other#contact)
+
+
+---
+
 Source: https://1494labs.com/secondaries-and-strip-sale-accounting/
 
 # Secondaries and Strip Sale Accounting
@@ -4757,6 +6058,10 @@ Side pockets are also called illiquid or designated investments and special situ
 
 - [Side pockets and investor participation](https://1494labs.com/notes/side-pockets-and-investor-participation/)
 
+## Buyer Questions
+
+- [How Does a Side Pocket Affect Dealing NAV?](https://1494labs.com/how-a-side-pocket-affects-dealing-nav/)
+
 ## Questions
 
 ### Does dealing NAV exclude the side pocket?
@@ -4800,6 +6105,329 @@ Tell us which funds, structures and accounting terms you need to review.
 
 ---
 
+Source: https://1494labs.com/trace-a-journal-entry-to-its-source/
+
+# How Do You Trace a Journal Entry Back to the Transaction Behind It?
+
+Each journal entry records a source type and a source identifier. Journal Entries shows the posting lines with the source label, and distribution entries also link straight to the source transaction.
+
+## What the Product Does
+
+- Journal Entries shows the postings created by accounting transactions. Each journal entry retains its source type and source identifier. The entry detail displays the accounting lines and the recorded transaction source.
+
+- Reporting provides the trial balance for the fund, including the balance frozen at close and its revisions. The frozen balance preserves the ledger totals used for that close and subsequent review.
+
+- Capital Accounts shows investor balances for the selected fund. Accounting checks compare investor capital snapshots with general ledger capital, giving the investor balances a defined tie to the fund's capital accounts.
+
+- The Fees screen calculates period management fees from the fund's saved terms. Accruals can be posted and reversed, giving the period fee a corresponding accounting entry in the fund's books.
+
+## Related Questions
+
+### Can I retrieve the trial balance frozen at close?
+
+Yes. Reporting includes frozen trial balances and revisions. The frozen balance keeps the ledger totals frozen at the close, so a reviewer can inspect the recorded close and the revisions attached to it.
+
+### Do investor capital accounts tie to general ledger capital?
+
+Yes. The accounting checks compare investor capital balances with the fund's general ledger capital. Capital Accounts displays the investor balances. The tie is an accounting invariant checked across the book.
+
+### Can a calculated management fee post to the books?
+
+Yes. After fee terms are configured, Fees calculates the period accrual and provides posting and reversal actions. The posted accrual records the management fee in the fund's accounting books.
+
+### Can I identify the transaction behind a journal entry?
+
+Yes. Each journal entry records a source type and source identifier. Journal Entries displays the posting detail and source label; underlying distribution entries also have a direct link to the source transaction.
+
+## Related Accounting Pages
+
+- [Close, Controls and Reconciliation](https://1494labs.com/close-controls-and-reconciliation/)
+
+- [How Do You Keep a Trial Balance Frozen at Period Close?](https://1494labs.com/frozen-trial-balance-at-period-close/)
+
+- [How Do You Reopen a Closed Fund Period With a Recorded Reason?](https://1494labs.com/reopening-a-closed-fund-period/)
+
+- [How Do You Prove Investor Capital Accounts Tie to the General Ledger?](https://1494labs.com/prove-investor-capital-accounts-tie-to-the-ledger/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=other#contact)
+
+
+---
+
+Source: https://1494labs.com/trust-beneficiary-interests-alongside-the-trust/
+
+# Can You Record Trust Beneficiary Interests Alongside the Trust?
+
+Yes. Beneficiary interests are recorded as memo records against the trust, and the Family Office Net Worth view shows them beside it.
+
+## What the Product Does
+
+- Trust beneficiary interests are recorded against the trust. The Family Office Net Worth view displays the beneficiary information beside the trust, keeping the beneficiary interest on the recorded trust vehicle.
+
+- Family Office shows holding companies, family partnerships, trusts, personal accounts and individuals in a household structure. Fund setup records vehicle types, including GRATs, and the structure chart displays the ownership layers.
+
+- The Family Office Net Worth view groups household value by category, holder and period. It includes movement between periods and supports the household reporting package, giving family finance teams a consolidated value view.
+
+- Family vehicles can hold private fund interests, portfolio companies and internal fund interests. Underlying Funds and Companies record the private investments, with fund capital activity attached to the holding vehicle's investment record.
+
+## Related Questions
+
+### Can I represent a household's companies, partnerships and trusts?
+
+Yes. Vehicle setup and the household structure chart support holding companies, partnerships, trusts, personal accounts and individuals. GRAT is a recorded vehicle type. The chart shows the layers represented in the household book.
+
+### Can I see household net worth by entity and asset category?
+
+Yes. Family Office provides consolidated net worth by category, holder and period, including movement. Household reporting packages can include the net worth results for the family's reporting process.
+
+### Can a family partnership hold private fund interests and companies?
+
+Yes. Family vehicles use the underlying-fund and company investment records for private holdings. The same asset-side capital activity records calls and distributions on the family vehicle's underlying fund investments.
+
+### Can I display beneficiary interests alongside a trust?
+
+Yes. Beneficiary interests can be recorded against a trust, and the Family Office Net Worth view displays the beneficiary information. The interests are memo records on that trust.
+
+## Related Accounting Pages
+
+- [Holding Company and Family Office Entity Accounting](https://1494labs.com/holding-company-and-family-office-entity-accounting/)
+
+- [How Do You Allocate Fund Income Through Several Ownership Layers?](https://1494labs.com/income-allocation-through-ownership-layers/)
+
+- [How Do You Model Trusts, GRATs and Partnerships in One Household Book?](https://1494labs.com/trusts-grats-and-partnerships-in-one-household-book/)
+
+- [How Can a Family Office Replace Spreadsheets for Household Net Worth Reporting?](https://1494labs.com/replace-spreadsheets-for-household-net-worth/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=family-office#contact)
+
+
+---
+
+Source: https://1494labs.com/trusts-grats-and-partnerships-in-one-household-book/
+
+# How Do You Model Trusts, GRATs and Partnerships in One Household Book?
+
+Family Office shows holding companies, family partnerships, trusts, personal accounts and individuals in one household structure. Fund setup records the vehicle types, GRATs included, and the structure chart shows the ownership layers.
+
+## What the Product Does
+
+- Family Office shows holding companies, family partnerships, trusts, personal accounts and individuals in a household structure. Fund setup records vehicle types, including GRATs, and the structure chart displays the ownership layers.
+
+- Trust beneficiary interests are recorded against the trust. The Family Office Net Worth view displays the beneficiary information beside the trust, keeping the beneficiary interest on the recorded trust vehicle.
+
+- The household structure chart traces ownership through entities. Ownership weights come from the capital holdings, and Allocations uses those relationships to carry income through the chain, including structures with shared ownership subtrees.
+
+- The Family Office Net Worth view groups household value by category, holder and period. It includes movement between periods and supports the household reporting package, giving family finance teams a consolidated value view.
+
+## Related Questions
+
+### Can I display beneficiary interests alongside a trust?
+
+Yes. Beneficiary interests can be recorded against a trust, and the Family Office Net Worth view displays the beneficiary information. The interests are memo records on that trust.
+
+### Can income allocations follow ownership across family entities?
+
+Yes. The structure chart and Allocations use ownership weights derived from capital holdings. Income cascades follow those relationships across the household's entities, including shared ownership subtrees.
+
+### Can I see household net worth by entity and asset category?
+
+Yes. Family Office provides consolidated net worth by category, holder and period, including movement. Household reporting packages can include the net worth results for the family's reporting process.
+
+### Can I represent a household's companies, partnerships and trusts?
+
+Yes. Vehicle setup and the household structure chart support holding companies, partnerships, trusts, personal accounts and individuals. GRAT is a recorded vehicle type. The chart shows the layers represented in the household book.
+
+## Related Accounting Pages
+
+- [Holding Company and Family Office Entity Accounting](https://1494labs.com/holding-company-and-family-office-entity-accounting/)
+
+- [How Do You Allocate Fund Income Through Several Ownership Layers?](https://1494labs.com/income-allocation-through-ownership-layers/)
+
+- [Can You Record Trust Beneficiary Interests Alongside the Trust?](https://1494labs.com/trust-beneficiary-interests-alongside-the-trust/)
+
+- [How Can a Family Office Replace Spreadsheets for Household Net Worth Reporting?](https://1494labs.com/replace-spreadsheets-for-household-net-worth/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=family-office#contact)
+
+
+---
+
+Source: https://1494labs.com/unfunded-commitments-by-investor-and-fund/
+
+# How Do You Track Unfunded Commitments by Investor and Fund?
+
+Capital Accounts shows unfunded commitments for each investor and each fund. A fund setting chooses the historical or spot measure, so the reported amount follows the basis selected for that fund.
+
+## What the Product Does
+
+- Capital Accounts shows unfunded commitments by investor and fund. A fund setting chooses the historical or spot measure, so the reported unfunded amount follows the accounting basis selected for that fund.
+
+- Fund setup records the legal entity, base currency and fiscal year. Closed-end funds also carry vintage, fund term, extension dates and hard cap, so the fund record contains the terms used by the accounting team.
+
+- Capital call notices are available as PDFs through the API. The notice carries the investor's amount, due date and wire instructions from approved bank details, for the accounting team's call-notice process.
+
+- Capital Accounts shows investor balances for the selected fund. Accounting checks compare investor capital snapshots with general ledger capital, giving the investor balances a defined tie to the fund's capital accounts.
+
+## Related Questions
+
+### Can I record a closed-end fund's vintage and term?
+
+Yes. Fund setup includes vintage, investment term, extension dates and hard cap for closed-end funds, alongside the legal entity, currency and fiscal year. These fields belong to the fund record.
+
+### Can I retrieve a capital call notice through the API?
+
+Yes. The capital call notice endpoint returns a PDF with the investor's amount, due date and wire instructions. Wire instructions come from approved bank details. The notice is retrieved through the API.
+
+### Do investor capital accounts tie to general ledger capital?
+
+Yes. The accounting checks compare investor capital balances with the fund's general ledger capital. Capital Accounts displays the investor balances. The tie is an accounting invariant checked across the book.
+
+### Can I see unfunded commitments by investor?
+
+Yes. Capital Accounts reports unfunded commitments per investor and per fund. The fund's setting selects the historical or spot measure used in that view, giving the team a defined basis for the outstanding amount.
+
+## Related Accounting Pages
+
+- [Capital Call and Distribution Software](https://1494labs.com/capital-call-and-distribution-software/)
+
+- [How Do You Control Changes to Investor Bank Details?](https://1494labs.com/approving-changes-to-investor-bank-details/)
+
+- [Buyer Questions](https://1494labs.com/buyer-questions/)
+
+- [Fund Accounting Glossary](https://1494labs.com/glossary/)
+
+- [Capabilities and Status](https://1494labs.com/capabilities/)
+
+## Request a Demo
+
+Tell us which funds, structures and accounting terms you need to review.
+
+[Request a demo](https://1494labs.com/?segment=pevc#contact)
+
+
+---
+
+Source: https://1494labs.com/venture-capital-fund-accounting/
+
+# Venture Capital Fund Accounting
+
+For venture managers, emerging managers, and the fund CFOs and administrators who keep their books.
+
+## Portfolio companies as they are actually financed
+
+A venture fund's value sits in a few dozen private companies, each with its own financing history. The books follow that history company by company.
+
+- ✓SAFEs, convertible notes and priced rounds recorded as instruments on each company.
+
+- ✓A cap table per company, with the fund's ownership and fully diluted percentages.
+
+- ✓Secondary share transfers between holders at a company.
+
+- ✓Quarter-end marks up or down, each with its date, method and memo.
+
+- ✓Exit proceeds run through liquidation preferences, participation and caps.
+
+## Checks that catch what venture books get wrong
+
+Most errors in a venture fund's books follow a few patterns. Each one is checked against the fund's own records, with no second set of books needed:
+
+- A company carried at a mark older than its latest priced round.
+
+- A SAFE or note that was never converted when the company raised a priced round.
+
+- A holding with no mark, or investment cash with no holding behind it.
+
+- A capital call that doesn't tie to the investor's commitment.
+
+- Cost basis that doesn't match the investments made, and a recurring expense that didn't post.
+
+If an administrator keeps the official books, their schedule of investments is compared with yours company by company and class by class. A missing company or a different share count is flagged with its likely cause.
+
+## LPs, carry and reporting
+
+- Capital calls and distributions with investor notices, and unfunded commitments by investor.
+
+- Management fees calculated from the fund's terms and posted to the books.
+
+- European or American waterfalls, and a carry plan that splits carry among partners with vesting and leaver terms.
+
+- Company financials and KPIs collected by upload or a secure link to each company, kept beside the mark they support.
+
+- Investor statements with contributions, distributions, allocated results, fees and ending capital.
+
+## Questions
+
+### Can I record SAFEs and convertible notes?
+
+Yes. SAFEs, convertible notes and priced rounds are recorded as instruments on each portfolio company, so the fund's position reflects how each company was actually financed.
+
+### Can I see fully diluted ownership for each company?
+
+Yes. Each portfolio company has a cap table with the fund's ownership percent and its fully diluted percent, kept current as rounds and secondary transfers are recorded.
+
+### Can it check the books our administrator keeps?
+
+Yes. The administrator's schedule of investments is compared with the fund's own records company by company and class by class. A missing company or a different share count is flagged, with the likely cause taken from the cap table.
+
+### Can carry be split among partners with vesting?
+
+Yes. A carry plan records each principal's share, the vesting schedule and leaver treatment, and allocates carry to each principal from the fund's waterfall.
+
+### How are exit proceeds calculated?
+
+The company exit calculation runs the proceeds through liquidation preferences, participation and caps, using the company's capital structure to allocate the exit value across its security classes.
+
+## Related Accounting Pages
+
+- [Private Equity Fund Accounting](https://1494labs.com/private-equity-fund-accounting/)
+
+- [Portfolio Company KPI Collection](https://1494labs.com/portfolio-company-kpi-collection/)
+
+- [Waterfall and Carried Interest Accounting](https://1494labs.com/waterfall-and-carried-interest-accounting/)
+
+- [Capital Call and Distribution Software](https://1494labs.com/capital-call-and-distribution-software/)
+
+- [Fund and Investor Reporting](https://1494labs.com/fund-and-investor-reporting/)
+
+## Bring two or three of your hardest cases
+
+A SAFE that converted at a messy round, a down round, a partner who left before their carry vested. We work through them with you and show the entries that come out.
+
+[Request a demo](https://1494labs.com/?segment=pevc#contact)
+
+
+---
+
 Source: https://1494labs.com/waterfall-and-carried-interest-accounting/
 
 # Waterfall and Carried Interest Accounting
@@ -4833,6 +6461,12 @@ Carried interest, preferred return, hurdle, catch-up and distribution tiers desc
 ## Related Notes
 
 - [European and American waterfalls](https://1494labs.com/notes/european-vs-american-waterfall/)
+
+## Buyer Questions
+
+- [How Do You Measure a GP Clawback and Record the Repayment?](https://1494labs.com/gp-clawback-measurement-and-repayment/)
+
+- [What Can Replace a Spreadsheet Distribution Waterfall?](https://1494labs.com/replace-a-spreadsheet-distribution-waterfall/)
 
 ## Questions
 

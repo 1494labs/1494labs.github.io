@@ -26,6 +26,10 @@ For fund managers, allocators and administrators preparing NAV and investor repo
 
 - [ABOR and IBOR](https://1494labs.com/notes/abor-and-ibor/)
 
+## Buyer Questions
+
+- [How Do You Review Investor Statements Before Publishing a Run?](https://1494labs.com/review-investor-statements-before-publishing/)
+
 ## Questions
 
 ### Can I prepare the financial statements for one fund and period?

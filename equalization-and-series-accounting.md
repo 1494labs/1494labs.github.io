@@ -30,6 +30,10 @@ Equalization and series accounting are performance-fee terms for investors enter
 
 - [High-water marks and partial redemptions](https://1494labs.com/notes/high-water-marks-and-partial-redemptions/)
 
+## Buyer Questions
+
+- [Can Fund Accounting Software Run Equalization or Series Accounting for Each Fund?](https://1494labs.com/equalization-or-series-accounting-per-fund/)
+
 ## Questions
 
 ### Can I choose equalization or series accounting per fund?

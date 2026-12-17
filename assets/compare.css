@@ -1,0 +1,9 @@
+.product-comparison { border: 0; box-shadow: none; }
+.product-comparison table { min-width: 0; font-size: 1rem; }
+@media (max-width: 560px) {
+  .product-comparison table { table-layout: fixed; font-size: .875rem; }
+  .product-comparison th, .product-comparison td { padding-inline: 5px; overflow-wrap: break-word; }
+  .product-comparison th:nth-child(1) { width: 25%; }
+  .product-comparison th:nth-child(2) { width: 22%; }
+  .product-comparison th:nth-child(4) { width: 27%; }
+}

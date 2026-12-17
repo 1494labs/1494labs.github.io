@@ -64,6 +64,12 @@ For fund managers, allocators and fund administrators.
 
 - [Management fee offsets](https://1494labs.com/notes/management-fee-offsets/)
 
+## Buyer Questions
+
+- [How Do You Calculate Management Fees With Step-Downs and Post the Accrual?](https://1494labs.com/management-fee-step-downs-and-posting/)
+
+- [What Replaces a Spreadsheet NAV for a Fund With Several Share Classes?](https://1494labs.com/replace-a-spreadsheet-nav-for-several-share-classes/)
+
 ## Questions
 
 ### Can I strike NAV for the fund and its share classes?

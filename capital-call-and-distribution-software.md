@@ -22,6 +22,12 @@ For fund managers, allocators and administrators tracking investor commitments a
 
 Commitment budget, called capital and unfunded commitment describe an investor's funding position. Recallable capital and distributions recycled describe returned amounts that the fund terms permit to be called again.
 
+## Buyer Questions
+
+- [How Do You Track Unfunded Commitments by Investor and Fund?](https://1494labs.com/unfunded-commitments-by-investor-and-fund/)
+
+- [How Do You Control Changes to Investor Bank Details?](https://1494labs.com/approving-changes-to-investor-bank-details/)
+
 ## Questions
 
 ### Can I retrieve a capital call notice through the API?

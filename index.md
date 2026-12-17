@@ -70,7 +70,7 @@ NAV by share class, 19(a) notices and BDC asset coverage from the book.
 
 ### [Real estate funds and REITs](https://1494labs.com/real-estate-fund-accounting/)
 
-Leases, occupancy and NOI by property, DSCR and LTV covenants on the debt, and a deal-by-deal promote, with REIT tests from the book.
+Leases, occupancy and NOI by property, DSCR and LTV on the debt, and the fund's promote, with REIT tests from the book.
 
 - Many funds · One platformClose sign-off and statement runs
 
@@ -110,7 +110,7 @@ Opening capital, net profit and loss, and ending capital for six investor accoun
 
 - Allocations by class, series and sleeve, and investor NAV in the class currency.
 
-![Series table, one series per subscription month](https://1494labs.com/assets/screens/series.jpg)**One series per subscription month.** Each is issued at 100.00 in its own inception period and measured against its own high-water mark.
+![Series table, one series per subscription month](https://1494labs.com/assets/screens/series.7f98fbc2.jpg)**One series per subscription month.** Each is issued at 100.00 in its own inception period and measured against its own high-water mark.
 
 ### [Complex structures](https://1494labs.com/holding-company-and-family-office-entity-accounting/)
 
@@ -122,13 +122,13 @@ Opening capital, net profit and loss, and ending capital for six investor accoun
 
 - Fund of funds look-through to the underlying holdings, on both ownership bases.
 
-![Ownership graph of a family structure](https://1494labs.com/assets/screens/structure-graph.jpg)**Every vehicle once, with its owners converging on it.** A vehicle with several owners appears once, where a set of separate trees would repeat it on every branch.
+![Ownership graph of a family structure](https://1494labs.com/assets/screens/structure-graph.60cc35a2.jpg)**Every vehicle once, with its owners converging on it.** A vehicle with several owners appears once, where a set of separate trees would repeat it on every branch.
 
 ### [Portfolio accounting across asset classes](https://1494labs.com/portfolio-accounting/)
 
 - Public and private equity, fixed income, loans, credit facilities on both sides, real estate and REITs, derivatives, hedge fund and private fund interests, and digital assets, in any currency.
 
-![Holdings table with each manager at cost and at value](https://1494labs.com/assets/screens/portfolio-holdings.jpg)**Six managers, each at cost and at value.** The date each was last revalued sits on the row, because the age of an input is part of the number.
+![Holdings table with each manager at cost and at value](https://1494labs.com/assets/screens/portfolio-holdings.3916f10a.jpg)**Six managers, each at cost and at value.** The date each was last revalued sits on the row, because the age of an input is part of the number.
 
 ### [Close, controls and reconciliation](https://1494labs.com/close-controls-and-reconciliation/)
 
@@ -140,7 +140,7 @@ Opening capital, net profit and loss, and ending capital for six investor accoun
 
 - A check that recomputes every fund's arithmetic each morning.
 
-![Reconciliation break with expected, actual and difference](https://1494labs.com/assets/screens/break-detail.jpg)**Expected, actual, difference, and a decision with a name on it.** Resolved means the numbers now agree. Accepted means they still differ and somebody decided that is correct, with a note.
+![Reconciliation break with expected, actual and difference](https://1494labs.com/assets/screens/break-detail.dc783d42.jpg)**Expected, actual, difference, and a decision with a name on it.** Resolved means the numbers now agree. Accepted means they still differ and somebody decided that is correct, with a note.
 
 ### [Reporting](https://1494labs.com/fund-and-investor-reporting/)
 
@@ -148,7 +148,7 @@ Opening capital, net profit and loss, and ending capital for six investor accoun
 
 - Saved analyses that refresh on the platform and can be pulled through the API.
 
-![ILPA capital account statement lines for each investor account: beginning NAV, contributions and distributions](https://1494labs.com/assets/screens/ilpa-capital-account.jpg)**Statement lines for every investor account.** Beginning NAV, contributions and distributions on the ILPA template's own rows, with a check that all statements foot.
+![ILPA capital account statement lines for each investor account: beginning NAV, contributions and distributions](https://1494labs.com/assets/screens/ilpa-capital-account.211b6f9c.jpg)**Statement lines for every investor account.** Beginning NAV, contributions and distributions on the ILPA template's own rows, with a check that all statements foot.
 
 ### [Getting your documents and data in](https://1494labs.com/fund-accounting-api-and-ai/)
 

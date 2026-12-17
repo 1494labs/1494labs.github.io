@@ -32,6 +32,12 @@ Carried interest, preferred return, hurdle, catch-up and distribution tiers desc
 
 - [European and American waterfalls](https://1494labs.com/notes/european-vs-american-waterfall/)
 
+## Buyer Questions
+
+- [How Do You Measure a GP Clawback and Record the Repayment?](https://1494labs.com/gp-clawback-measurement-and-repayment/)
+
+- [What Can Replace a Spreadsheet Distribution Waterfall?](https://1494labs.com/replace-a-spreadsheet-distribution-waterfall/)
+
 ## Questions
 
 ### Can I preview and post a distribution waterfall?

@@ -28,6 +28,18 @@ For controllers and administrators closing funds and reviewing reconciliation ex
 
 - [Converting from a fund administrator](https://1494labs.com/notes/converting-from-a-fund-administrator/)
 
+## Buyer Questions
+
+- [How Do You Keep a Trial Balance Frozen at Period Close?](https://1494labs.com/frozen-trial-balance-at-period-close/)
+
+- [How Do You Reopen a Closed Fund Period With a Recorded Reason?](https://1494labs.com/reopening-a-closed-fund-period/)
+
+- [How Do You Trace a Journal Entry Back to the Transaction Behind It?](https://1494labs.com/trace-a-journal-entry-to-its-source/)
+
+- [How Do You Prove Investor Capital Accounts Tie to the General Ledger?](https://1494labs.com/prove-investor-capital-accounts-tie-to-the-ledger/)
+
+- [What Replaces a Spreadsheet Close Checklist and Manual Journal Entries?](https://1494labs.com/replace-a-spreadsheet-close-checklist/)
+
 ## Questions
 
 ### Can I identify the transaction behind a journal entry?

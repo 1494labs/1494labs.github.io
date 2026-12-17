@@ -28,6 +28,12 @@ For private equity and venture finance teams collecting company financials and r
 
 Company financials include revenue, EBITDA and net debt. KPIs are the additional operating measures defined in each company template. Reporting dates and company currency stay with the submitted figures.
 
+## Buyer Questions
+
+- [How Do You Calculate Exit Proceeds With Liquidation Preferences and Caps?](https://1494labs.com/exit-proceeds-with-liquidation-preferences-and-caps/)
+
+- [How Do You Record a Quarter-End Valuation for a Portfolio Company?](https://1494labs.com/quarter-end-valuation-for-a-portfolio-company/)
+
 ## Questions
 
 ### Can a company submit its financials through a secure link?
